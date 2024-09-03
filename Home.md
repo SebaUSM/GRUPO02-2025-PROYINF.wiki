@@ -2,4 +2,6 @@
 
 Los elementos del trabajo son los siguientes:
 
-# [Diagrama de contexto](https://github.com/SebaUSM/hito-1/wiki/Diagrama-de-contexto)
+* [Objetivos y criterios de éxito](https://github.com/SebaUSM/hito-1/wiki/Objetivos-y-Criterios-de-éxito)
+* [Diagrama de contexto](https://github.com/SebaUSM/hito-1/wiki/Diagrama-de-contexto)
+* [Modelo de Dominio](https://github.com/SebaUSM/hito-1/wiki/Modelo-de-dominio)
