@@ -1,4 +1,5 @@
 Aquí va el modelo de dominio:
 
-![Diagrama de dominio](https://github.com/user-attachments/assets/0d27a82b-3b38-4c43-a619-c8cf651c58af)
+![Diagrama de dominio](https://github.com/user-attachments/assets/542eb8c5-9e9e-4700-a830-5986f5660824)
+
 
