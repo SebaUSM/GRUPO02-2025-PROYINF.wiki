@@ -1,4 +1,4 @@
-Aquí van los diagramas de secuencia
+Aquí van los diagramas de secuencia:
 (HU1):
 Escenario:
 
