@@ -4,7 +4,7 @@
 
 ***
 
-### HU002: Usuario
+### HU002: Interfaz web y búsqueda
 ##### Escenario: 
 El usuario entra a la página de FIA y busca sus temas de interés a lo que el sistema deberá encontrar, mediante los parametros ingresados, boletines acordes para mostrarlos al usuario en forma de listado de todas las coincidencias. Adicionalmente se van guardando datos del usuario para poder mostrar temas de su interés cuando vuelva a ingresar.
 
