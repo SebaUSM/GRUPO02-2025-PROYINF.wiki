@@ -14,5 +14,5 @@
 
 Aquí va el diagrama de contexto:
 
-![Diagrama de contexto FIA](https://github.com/user-attachments/assets/0d0acb1d-3948-4fbb-92e0-cfb16466eac1)
+![Diagrama de contexto FIA](https://github.com/user-attachments/assets/cabd6bfb-a52f-46f7-9915-77f9cdc2899a)
 
