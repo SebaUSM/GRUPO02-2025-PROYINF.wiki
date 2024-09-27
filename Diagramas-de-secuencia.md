@@ -12,3 +12,11 @@ La bibliotecóloga entra a la pagina de FIA luego de la validación respectiva p
 El usuario entra a la página de FIA y busca sus temas de interés a lo que el sistema deberá encontrar, mediante los parámetros ingresados, boletines acordes para mostrarlos al usuario en forma de listado de todas las coincidencias. Adicionalmente se van guardando datos del usuario para poder mostrar temas de su interés cuando vuelva a ingresar.
 
 ![image](https://github.com/user-attachments/assets/dac63190-17d0-4ce1-acc8-034fadac9242)
+
+
+***
+### HU003: Herramientas de administración
+##### Escenario:
+Cuando el directorio accede a la pagina de FIA luego de la correspondiente validación de su perfil, obtiene acceso a la administración de los boletines, al iniciar esta herramienta  se conecta la base de datos, donde mediante la herramienta se podrá categorizar por tags los estados de los archivos, así si el directorio desea mostrar los boletines con estado "pendiente" para su revisión, el gestor de boletines le entregará el listado correspondiente a la categoría solicitada. Posteriormente el directorio tiene las posibilidades de editar, eliminar o agregar boletines para que así mediante su autorización estos sean subidos a la base de datos y sean mostrados en la web.
+
+![image](https://github.com/user-attachments/assets/9271c4ba-e9cf-4e87-a842-d86062b09b8e)
