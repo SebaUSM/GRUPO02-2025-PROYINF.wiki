@@ -8,6 +8,6 @@ Se utilizará un sistema de inteligencia artificial (VIGIFIA), con el fin de sel
 ## Criterios de éxito
 
 * La disminución del tiempo se puede comprobar a través de la comparación entre la demora en la creación de boletines actual con la nueva.
-* La facilitación del uso del Software se puede observar a través de una encuesta a los empleados de FIA considerando sus tiempo de adaptabilidad.
+* La facilitación del uso del Software se puede observar a través de una encuesta a los empleados de FIA considerando sus tiempos de adaptabilidad.
 * La redacción acorde a los parámetros establecidos se puede evaluar gracias a el feedback del directorio y los usuarios finales.
 
