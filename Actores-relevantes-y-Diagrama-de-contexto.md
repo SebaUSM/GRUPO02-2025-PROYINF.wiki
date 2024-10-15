@@ -1,6 +1,5 @@
 ## Actores relevantes y Diagrama de contexto
 * Actores internos:
-  * Sistema de boletines: Se encargará de utilizar IA en conjunto de los parámetros establecidos por FIA para la realización de boletines, que serán subidos a la página web.
   * Bibliotecóloga: Agente responsable de entregar los parámetros y solicitudes a la IA para su búsqueda de información y posterior subida a la web.
   * Administrador: Encargado de realizar mantenciones a la página web y sistemas.
   * Directorio: Grupo de ejecutivos que validan la veracidad, congruencia e importancia del boletín entregado.
