@@ -20,3 +20,11 @@ El usuario entra a la página de FIA y busca sus temas de interés a lo que el s
 Cuando el directorio accede a la pagina de FIA luego de la correspondiente validación de su perfil, obtiene acceso a la administración de los boletines, al iniciar esta herramienta  se conecta la base de datos, donde mediante la herramienta se podrá categorizar por tags los estados de los archivos, así si el directorio desea mostrar los boletines con estado "pendiente" para su revisión, el gestor de boletines le entregará el listado correspondiente a la categoría solicitada. Posteriormente el directorio tiene las posibilidades de editar, eliminar o agregar boletines para que así mediante su autorización estos sean subidos a la base de datos y sean mostrados en la web.
 
 ![image](https://github.com/user-attachments/assets/9271c4ba-e9cf-4e87-a842-d86062b09b8e)
+
+***
+### HU004: Credenciales Bibliotecóloga
+##### Escenario:
+Cuando un usuario inicia sesión con sus credenciales correspondientes, se realiza una verificación de credenciales mediante la base de datos, si la combinación usuario-contraseña se encuentra registrada con permisos de bibliotecóloga en la base de datos entonces se otorga acceso a las funciones de gestión de boletines, herramientas las cuales son mostradas por la interfaz.
+
+![image](https://github.com/user-attachments/assets/1bdf8e1b-6f2f-4851-91a0-b6e05ffa2ccd)
+
