@@ -34,3 +34,11 @@ Cuando un usuario inicia sesión con sus credenciales correspondientes, se reali
 Cuando un usuario inicia sesión con sus credenciales correspondientes, se realiza una verificación de credenciales mediante la base de datos, si la combinación usuario-contraseña se encuentra registrada con permisos de administrador en la base de datos entonces se otorga acceso a las funciones de Herramientas de Administrador, funciones las cuales son mostradas por la interfaz.
 
 ![image](https://github.com/user-attachments/assets/7287b739-176b-41f6-b61f-e56934cd58d4)
+
+***
+### HU006: Búsqueda de boletines
+#### Escenario: 
+Cuando el usuario ES una bibliotecóloga, se muestra un gestor de búsqueda el cual recibe parámetros para poder buscar boletines que coincidan con lo solicitado en la base de datos, los resultados se recopilan y son mostrados por interfaz, pudiendo así facilitar la gestión/modificación mediante las herramientas de gestión de boletines
+
+![image](https://github.com/user-attachments/assets/8db54f75-70cf-4e5c-a072-441e310e3a3e)
+
