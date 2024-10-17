@@ -28,3 +28,9 @@ Cuando un usuario inicia sesión con sus credenciales correspondientes, se reali
 
 ![image](https://github.com/user-attachments/assets/1bdf8e1b-6f2f-4851-91a0-b6e05ffa2ccd)
 
+***
+### HU005: Credenciales Administrador
+#### Escenario: 
+Cuando un usuario inicia sesión con sus credenciales correspondientes, se realiza una verificación de credenciales mediante la base de datos, si la combinación usuario-contraseña se encuentra registrada con permisos de administrador en la base de datos entonces se otorga acceso a las funciones de Herramientas de Administrador, funciones las cuales son mostradas por la interfaz.
+
+![image](https://github.com/user-attachments/assets/7287b739-176b-41f6-b61f-e56934cd58d4)
