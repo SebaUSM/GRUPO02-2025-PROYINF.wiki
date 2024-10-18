@@ -8,5 +8,6 @@ Se utilizará un sistema de inteligencia artificial (VIGIFIA), con el fin de sel
 ## Criterios de éxito
 
 * La disminución del tiempo se puede comprobar a través de la comparación entre la demora en la creación de boletines actual con la nueva.
+* El software es intuitivo para los empleados de FIA, donde cada sección de la pagina es de fácil acceso y explícita.
 * La redacción acorde a los parámetros establecido es evaluada a través de revisiones de calidad de boletines por el directorio usando el software.
 
