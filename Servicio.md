@@ -7,7 +7,7 @@ Descripción de la utilidad de la API al proyecto:
 ## Endpoint 1: Obtener lista de usuarios
 
 - **URI**: /api/v1/usuarios
-- **Método**: `GET`
+- **Método**: GET
 - **Descripción**: Obtiene una lista de todos los usuarios registrados.
 
 ### Parámetros de Entrada
