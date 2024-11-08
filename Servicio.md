@@ -1,5 +1,5 @@
 # Documentación de la API
-Descripción de la utilidad de la API al proyecto: 
+Descripción de la utilidad de la API al proyecto: Este es el formato a utilizar, todo se va a modificar.
 
 ---
 
