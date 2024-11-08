@@ -6,3 +6,4 @@ Los elementos del trabajo son los siguientes:
 * [Actores relevantes y Diagrama de contexto](https://github.com/SebaUSM/hito-1/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de Dominio](https://github.com/SebaUSM/hito-1/wiki/Modelo-de-dominio)
 * [Diagramas de secuencia](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Diagramas-de-secuencia)
+* [Servicio](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Servicio)
