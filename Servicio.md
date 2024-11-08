@@ -1,6 +1,6 @@
 # Documentación de la API - Sección de Servicios
 
-Esta documentación describe cómo utilizar la API en el contexto del proyecto. A continuación, se detallan las URI, los métodos HTTP, los parámetros de entrada y salida, y los códigos de respuesta para cada endpoint.
+Descripción de la utilidad de la API al proyecto: 
 
 ---
 
