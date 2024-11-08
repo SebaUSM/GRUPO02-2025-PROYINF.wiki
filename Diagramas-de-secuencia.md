@@ -42,3 +42,9 @@ Cuando el usuario ES una bibliotecóloga, se muestra un gestor de búsqueda el c
 
 ![image](https://github.com/user-attachments/assets/8db54f75-70cf-4e5c-a072-441e310e3a3e)
 
+***
+### HU007: Operación de boletines
+#### Escenario: 
+Cuando el usuario es un administrador, se selecciona la operación a realizar en el boletín, tras esto el gestor de operaciones comunica a la API para que  lleve a cabo dicha solicitud, lo que modifica la base de datos, posteriormente a esto, se devuelve una respuesta al gestor de operaciones quién confirma que la operación se realizó con éxito, mostrándose en la interfaz 
+
+![image](https://github.com/user-attachments/assets/205dfbee-974a-497b-ac86-57bae0ec12f3)
