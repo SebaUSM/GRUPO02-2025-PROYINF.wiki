@@ -47,4 +47,4 @@ Cuando el usuario ES una bibliotecóloga, se muestra un gestor de búsqueda el c
 #### Escenario: 
 Cuando el usuario es un administrador, se selecciona la operación a realizar en el boletín, tras esto el gestor de operaciones comunica a la API para que  lleve a cabo dicha solicitud, lo que modifica la base de datos, posteriormente a esto, se devuelve una respuesta al gestor de operaciones quién confirma que la operación se realizó con éxito, mostrándose en la interfaz 
 
-![image](https://github.com/user-attachments/assets/205dfbee-974a-497b-ac86-57bae0ec12f3)
+![image](https://github.com/user-attachments/assets/59c2eb90-85af-410f-8f6a-e3f308c8598c)
