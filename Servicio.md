@@ -1,5 +1,4 @@
-# Documentación de la API - Sección de Servicios
-
+# Documentación de la API
 Descripción de la utilidad de la API al proyecto: 
 
 ---
