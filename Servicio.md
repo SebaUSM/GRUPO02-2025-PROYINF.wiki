@@ -37,6 +37,7 @@
     "pages": 3
   }
 }
+```
 
 ## Endpoint 2: Verificar Estado de Documento
 
@@ -63,3 +64,4 @@
   "progress": "50%",
   "estimatedCompletion": "2 minutes"
 }
+```
