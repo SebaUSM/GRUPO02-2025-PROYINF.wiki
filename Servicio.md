@@ -1,6 +1,6 @@
-# Documentación de la API de Document Generation
+# Documentación de la API de Adobe Document Generation
 
-**Descripción de la utilidad de la API al proyecto**: La API de Adobe Document Generation permite la generación automática de documentos en formato PDF a partir de plantillas y datos personalizados, facilitando la creación de boletines o reportes.
+**Descripción de la utilidad de la API al proyecto**: La API permite la generación automática de documentos en formato PDF a partir de plantillas y datos personalizados, facilitando la creación de boletines o reportes.
 
 ---
 
