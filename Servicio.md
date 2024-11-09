@@ -49,7 +49,7 @@
 
 | Parámetro | Tipo   | Obligatorio | Descripción                                   |
 |-----------|--------|-------------|-----------------------------------------------|
-| `id`      | string | Sí          | Identificador único del documento solicitado  |
+| `id`      | string | Sí          | ID del documento solicitado  |
 
 ### Respuesta
 
