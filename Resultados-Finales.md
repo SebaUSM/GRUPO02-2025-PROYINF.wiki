@@ -1,7 +1,7 @@
 # Resultados Finales del Proyecto
 
 ## Descripción General
-El proyecto consistió en el desarrollo de un sistema de gestión de boletines para la **Fundación para la Innovación Agraria (FIA)**. Este sistema permite a los usuarios maestros (Bibliotecólogas) subir documentos PDFs que corresponden a los boletines, estos se almacenan en una base de datos, en donde pueden ser visualizados por otros usuarios de diferentes roles.
+El proyecto consistió en el desarrollo de un sistema de gestión de boletines destinado a la **Fundación para la Innovación Agraria (FIA)**. Este sistema permite a los usuarios maestros (Bibliotecólogas) subir documentos PDFs que corresponden a los boletines, estos se almacenan en una base de datos, en donde pueden ser visualizados por otros usuarios de diferentes roles.
 
 ## Aspectos Trabajados
 ### Funcionalidades Implementadas
