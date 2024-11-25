@@ -1,67 +1,28 @@
 # Documentación de la API de Adobe Document Generation
 
-**Descripción de la utilidad de la API al proyecto**: La API permite la generación automática de documentos en formato PDF a partir de plantillas y datos personalizados, facilitando la creación de boletines o reportes.
+**Descripción de la utilidad de la API al proyecto**: Esta API manual permite gestionar boletines y manejar la autenticación de usuarios con roles definidos, permitiendo realizar operaciones de creación, consulta y visualización de boletines, con restricciones basadas en los roles de "admin" y "maestro".
 
 ---
 
-## Endpoint 1: Generación de Documento
-
-- **URI**: `/document/generate`
+### **1. Inicio de sesión**
+- **URI**: `/auth/login`
 - **Método**: `POST`
-- **Descripción**: Genera un documento a partir de una plantilla y datos personalizados en formato JSON.
+- **Descripción**: Permite a los usuarios iniciar sesión con sus credenciales. La ruta está conectada con el archivo `authController.js` y utiliza Knex para validar al usuario en la base de datos.
 
-### Parámetros de Entrada
+#### **Parámetros de Entrada**
+| Parámetro   | Tipo   | Obligatorio | Descripción                           |
+|-------------|--------|-------------|---------------------------------------|
+| `username`  | string | Sí          | Nombre de usuario del sistema.        |
+| `password`  | string | Sí          | Contraseña correspondiente al usuario.|
 
-| Parámetro       | Tipo   | Obligatorio | Descripción                                                   |
-|-----------------|--------|-------------|---------------------------------------------------------------|
-| `template`      | file   | Sí          | Archivo de plantilla en formato compatible                    |
-| `data`          | JSON   | Sí          | Objeto JSON con datos para rellenar en la plantilla           |
-| `outputFormat`  | string | No          | Formato de salida del documento (ej. "pdf")                   |
-| `metadataOptions` | JSON | No          | Configuración opcional para añadir metadatos al documento     |
-
-### Respuesta
-
-- **Código 200**: Éxito. Devuelve el documento generado.
-- **Código 400**: Error en la solicitud. Verificar los parámetros enviados.
-- **Código 401**: No autorizado. Problema con las credenciales o permisos.
-- **Código 500**: Error interno del servidor. Intente nuevamente más tarde.
+#### **Respuesta**
+- **Código 200**: Éxito. Devuelve el rol del usuario.
+- **Código 401**: Credenciales incorrectas.
+- **Código 500**: Error interno del servidor.
 
 #### Ejemplo de Respuesta Exitosa
 
 ```json
 {
-  "status": "success",
-  "documentUrl": "https://link.al.documento.generado.pdf",
-  "metadata": {
-    "size": "2MB",
-    "pages": 3
-  }
+  "role": "admin"
 }
-```
-
-## Endpoint 2: Verificar Estado de Documento
-
-- **URI**: `/document/status/{id}`
-- **Método**: `GET`
-- **Descripción**: Verifica el estado de procesamiento de un documento.
-
-### Parámetros de Entrada
-
-| Parámetro | Tipo   | Obligatorio | Descripción                                   |
-|-----------|--------|-------------|-----------------------------------------------|
-| `id`      | string | Sí          | ID del documento solicitado  |
-
-### Respuesta
-
-- **Código 200**: Éxito. Devuelve el estado actual del documento.
-- **Código 404**: Documento no encontrado. Verificar el ID proporcionado.
-
-#### Ejemplo de Respuesta Exitosa
-
-```json
-{
-  "status": "in_progress",
-  "progress": "50%",
-  "estimatedCompletion": "2 minutes"
-}
-```
