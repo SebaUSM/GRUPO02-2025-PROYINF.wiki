@@ -48,3 +48,10 @@ Cuando el usuario ES una bibliotecóloga, se muestra un gestor de búsqueda el c
 Cuando el usuario es un administrador, se selecciona la operación a realizar en el boletín, tras esto el gestor de operaciones comunica a la API para que  lleve a cabo dicha solicitud, lo que modifica la base de datos, posteriormente a esto, se devuelve una respuesta al gestor de operaciones quién confirma que la operación se realizó con éxito, mostrándose en la interfaz 
 
 ![image](https://github.com/user-attachments/assets/59c2eb90-85af-410f-8f6a-e3f308c8598c)
+
+***
+### HU008: Borrador de boletines
+#### Escenario: 
+Cuando el usuario es una bibliotecóloga, inicia sesión con sus credenciales correspondientes, el sistema valida la combinación de usuario y contraseña mediante el gestor de usuarios. Una vez autenticada, la bibliotecóloga puede acceder a la funcionalidad de generación de borradores. Cuando selecciona esta opción, el sistema consulta la base de datos para recuperar el formato del boletín de FIA, genera un borrador y lo muestra en la interfaz listo para su modificación
+
+
