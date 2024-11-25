@@ -30,3 +30,29 @@
 ]
 ```
 ### **2. Subir un boletín**
+- **URI**: `/upload`
+- **Método**: `POST`
+- **Descripción**: Permite a los usuarios con rol maestro subir un boletín en formato PDF.
+
+#### **Restricciones**
+- Solo usuarios con el rol "maestro" pueden acceder a este endpoint.
+
+#### **Parámetros de Entrada**
+| Parámetro | Tipo   | Obligatorio | Descripción                  |
+|-----------|--------|-------------|------------------------------|
+| `title`   | string | Sí          | Título del boletín.          |
+| `pdf`     | file   | Sí          | Archivo PDF del boletín.     |
+
+#### **Respuesta**
+- **Código 200**: Éxito. Devuelve un mensaje confirmando la subida.
+- **Código 500**: Error al subir el archivo.
+
+**Ejemplo de Respuesta Exitosa:**
+```json
+{
+  "message": "Archivo subido con éxito",
+  "pdf": {
+    "id": 3,
+    "title": "Boletín de Prueba"
+  }
+}
