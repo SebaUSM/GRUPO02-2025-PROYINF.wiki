@@ -54,4 +54,5 @@ Cuando el usuario es un administrador, se selecciona la operación a realizar en
 #### Escenario: 
 Cuando el usuario es una bibliotecóloga, inicia sesión con sus credenciales correspondientes, el sistema valida la combinación de usuario y contraseña en la base de datos. Una vez verificada las credenciales, la bibliotecóloga puede acceder a la funcionalidad de generación de borradores. Cuando selecciona esta opción, el sistema consulta la base de datos para recuperar el formato del boletín de FIA, genera un borrador y lo muestra en la interfaz listo para su modificación
 
+![Diagrama de secuencia](https://github.com/user-attachments/assets/b160e235-926d-4691-948e-396ba4adadcd)
 
