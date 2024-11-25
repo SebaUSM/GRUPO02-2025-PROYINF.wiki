@@ -20,14 +20,12 @@
 - **Código 401**: Credenciales incorrectas.
 - **Código 500**: Error interno del servidor.
 
-#### Ejemplo de Respuesta Exitosa
+**Ejemplo de Respuesta Exitosa:**
 
 ```json
-[
-  {
+{
   "role": "admin"
-  }
-]
+}
 ```
 ### **2. Subir un boletín**
 - **URI**: `/upload`
@@ -56,3 +54,4 @@
     "title": "Boletín de Prueba"
   }
 }
+```
