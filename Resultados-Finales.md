@@ -21,7 +21,7 @@ El proyecto consistió en el desarrollo de un sistema de gestión de boletines p
     - *HU008: Borradores de boletines*.
 ---
 
-## HU y su implementación en el sistema
+## Historias de Usuario y su implementación en el sistema
 | Historia de Usuario                                | Funcionalidad Implementada                        |
 |----------------------------------------------------|--------------------------------------------------|
 | HU001: Herramientas de filtrado y creación         | Subida de documentos mediante la API.        |
