@@ -28,3 +28,5 @@
   "role": "admin"
   }
 ]
+
+### **2. Subir un boletín**
