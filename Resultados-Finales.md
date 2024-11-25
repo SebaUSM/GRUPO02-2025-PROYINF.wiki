@@ -1,0 +1,63 @@
+# Resultados Finales del Proyecto
+
+## Descripción General
+El proyecto consistió en el desarrollo de un sistema de gestión de boletines para la **Fundación para la Innovación Agraria (FIA)**. Este sistema permite a los usuarios maestros (Bibliotecólogas) subir documentos PDFs que corresponden a los boletines, estos se almacenan en una base de datos, en donde pueden ser visualizados por otros usuarios de diferentes roles.
+
+## Aspectos Trabajados
+### Funcionalidades Implementadas
+- **Gestión de Roles de Usuario**:
+  - Implementación de roles diferenciados: Maestro (bibliotecóloga), Admin (administrador) y Usuario.
+  - Relacionada con las Historias de Usuario:
+    - *HU004: Credenciales Bibliotecóloga*.
+    - *HU005: Credenciales Administrador*.
+- **Subida y Gestión de Boletines**:
+  - Los boletines se pueden subir, eliminar y modificar desde la vista de la bibliotecóloga.
+  - Relacionada con las Historias de Usuario:
+    - *HU003: Herramientas de administración*.
+    - *HU007: Gestión de boletines a través de API*.
+- **Generación de Borradores**:
+  - Uso de la API para subir borradores de boletines con el formato FIA.
+  - Relacionada con las Historias de Usuario:
+    - *HU008: Borradores de boletines*.
+---
+
+## Matriz de Trazabilidad
+| Historia de Usuario                                | Funcionalidad Implementada                        |
+|----------------------------------------------------|--------------------------------------------------|
+| HU001: Herramientas de filtrado y creación         | Subida de documentos mediante la API.        |
+| HU002: Interfaz web y búsqueda                     | Muestra por pantalla el borrador de un boletín        |
+| HU003: Herramientas de administración              | Subida, eliminación y edición de boletines.      |
+| HU004: Credenciales Bibliotecóloga                | Inicio de sesión para bibliotecólogas.           |
+| HU005: Credenciales Administrador                 | Inicio de sesión para administradores.           |
+| HU007: Gestión de boletines a través de API       | Operaciones CRUD con boletines vía API.          |
+| HU008: Borradores de boletines                    | Muestra de borradores de boletines.  |
+
+---
+
+## Evaluación del Proyecto
+### ¿Logramos cumplir con los objetivos?
+- **Respuesta**: *No completamente*.
+- **Explicación**: Se lograron implementar las funcionalidades principales, como la gestión de usuarios, subida y visualización de boletines, así como la integración inicial con la API para la generación de borradores. Sin embargo, algunas historias de usuario no se lograron terminar debido a problemas internos y de tiempo.
+### Puntos Clave que Influyeron en el Resultado
+1. **Integración de APIs**: La implementación de la API permitió que se pudieran mostrar los PDFs en el sistema creado.
+2. **Código**: La separación del diseño, funcionamiento y configuraciones facilitó el desarrollo colaborativo, ya que cada parte del código estaba separada y era fácil de visualizar.
+3. **Limitaciones de Tiempo**: Algunas historias de usuario, como la recomendación de boletines basados en preferencias, no se completaron, debido a que requerían más tiempo para ser desarrolladas y su complejidad era mayor.
+---
+
+## Enlace del Vídeo
+- **Video**:
+
+---
+
+## Conclusiones y Futuras Mejoras
+### Conclusiones
+El sistema desarrollado proporciona una base para la gestión de boletines, ya que tiene roles definidos, los cuales son el rol de "maestro" y "admin", que a través de una API logran visualizar los boletines en el sistema, permitiendo agregar, eliminar o modificar de la base de datos. Asimismo otras funcionalidades pensadas no fueron posibles de implementar debido a su complejidad y el tiempo dado para desarrollar este sistema. Por otro lado, si se desea tener un sistema más complejo se requieren más personas para que se encarguen de distintas áreas del proyecto, permitiendo que se fortalezca la seguridad e implementación del Software.
+
+### Futuras Mejoras
+Lista de mejoras o funcionalidades que podrían implementarse en el futuro:
+- **Sistema de Recomendación**:
+  - Implementar un sistema que registre las preferencias de los usuarios y sugiera boletines relevantes (*HU002*).
+- **Automatización Completa de Borradores**:
+  - Perfeccionar el flujo de generación de documentos para que los borradores sean completamente automáticos (*HU001*, *HU008*).
+- **Estadísticas Avanzadas para Administradores**:
+  - Agregar un módulo para que los administradores puedan consultar las estadísticas sobre el uso del sistema y la interacción con los boletines (*HU005*).
