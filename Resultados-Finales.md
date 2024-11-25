@@ -51,7 +51,11 @@ El proyecto consistió en el desarrollo de un sistema de gestión de boletines d
 
 ## Conclusiones y Futuras Mejoras
 ### Conclusiones
-El sistema desarrollado proporciona una base para la gestión de boletines, ya que tiene roles definidos, los cuales son el rol de "maestro" y "admin", que a través de una API logran visualizar los boletines en el sistema, permitiendo agregar, eliminar o modificar de la base de datos. Por otro lado, otras funcionalidades pensadas no fueron posibles de implementar debido a su complejidad y el tiempo dado para desarrollar este sistema. Asimismo, si se desea tener un sistema más complejo se requieren más personas para que se encarguen de distintas áreas del proyecto, permitiendo que se fortalezca la seguridad e implementación del Software.
+El sistema desarrollado proporciona una base para la gestión de boletines, con roles definidos como "maestro" y "admin". Estos roles permiten realizar acciones como agregar, eliminar y modificar boletines directamente desde la base de datos, utilizando una API que facilita estas operaciones. Esto marca un avance importante en la organización y accesibilidad de los boletines dentro del sistema.
+
+Por otro lado, algunas funcionalidades planificadas, como la recomendación de boletines o estadísticas avanzadas, no se pudieron implementar debido a su complejidad y el tiempo disponible para desarrollar el sistema. Esto refleja la necesidad de un equipo más amplio que pueda abordar diferentes áreas del proyecto, fortaleciendo tanto la seguridad como la implementación del software.
+
+En general, el sistema cumple con algunos de los objetivos planteados, pero deja espacio para futuras mejoras que podrían llevarlo a un nivel más completo y funcional, como la automatización.
 
 ### Futuras Mejoras
 Lista de mejoras o funcionalidades que podrían implementarse en el futuro:
