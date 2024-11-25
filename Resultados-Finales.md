@@ -58,6 +58,6 @@ Lista de mejoras o funcionalidades que podrían implementarse en el futuro:
 - **Sistema de Recomendación**:
   - Implementar un sistema que registre las preferencias de los usuarios y sugiera boletines relevantes (*HU002*).
 - **Automatización Completa de Borradores**:
-  - Perfeccionar el flujo de generación de documentos para que los borradores sean completamente automáticos (*HU001*, *HU008*).
+  - Perfeccionar la generación de documentos para que los borradores sean completamente automáticos (*HU001*, *HU008*).
 - **Estadísticas Avanzadas para Administradores**:
   - Agregar un módulo para que los administradores puedan consultar las estadísticas sobre el uso del sistema y la interacción con los boletines (*HU005*).
