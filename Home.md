@@ -7,3 +7,4 @@ Los elementos del trabajo son los siguientes:
 * [Modelo de Dominio](https://github.com/SebaUSM/hito-1/wiki/Modelo-de-dominio)
 * [Diagramas de secuencia](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Diagramas-de-secuencia)
 * [Servicio](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Servicio)
+* [Resultados Finales](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Resultados-Finales)
