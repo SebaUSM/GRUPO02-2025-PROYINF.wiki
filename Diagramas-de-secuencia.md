@@ -50,7 +50,7 @@ Cuando el usuario es un administrador, se selecciona la operación a realizar en
 ![image](https://github.com/user-attachments/assets/59c2eb90-85af-410f-8f6a-e3f308c8598c)
 
 ***
-### HU008: Borrador de boletines
+### HU008: Borradores de boletines
 #### Escenario: 
 Cuando el usuario es una bibliotecóloga, inicia sesión con sus credenciales correspondientes, el sistema valida la combinación de usuario y contraseña en la base de datos. Una vez verificada las credenciales, la bibliotecóloga puede acceder a la funcionalidad de generación de borradores. Cuando selecciona esta opción, el sistema consulta la base de datos para recuperar el formato del boletín de FIA, genera un borrador y lo muestra en la interfaz listo para su modificación
 
