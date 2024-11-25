@@ -23,10 +23,11 @@
 #### Ejemplo de Respuesta Exitosa
 
 ```json
+[
 {
   "role": "admin"
 }
-
+]
 ### **2. Subir un boletín**
 - **URI**: `/upload`
 - **Método**: `POST`
