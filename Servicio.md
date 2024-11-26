@@ -1,4 +1,4 @@
-# Documentación de la API de Adobe Document Generation
+# Documentación de la API manual
 
 **Descripción de la utilidad de la API al proyecto**: Esta API manual permite gestionar boletines y manejar la autenticación de usuarios con roles definidos, permitiendo realizar operaciones de creación, consulta y visualización de boletines, con restricciones basadas en los roles de "admin" y "maestro".
 
