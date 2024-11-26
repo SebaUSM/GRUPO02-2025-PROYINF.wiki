@@ -45,7 +45,7 @@ El proyecto consistió en el desarrollo de un sistema de gestión de boletines d
 ---
 
 ## Enlace del Vídeo
-- **Video**:
+- **Video**: (https://drive.google.com/file/d/1kk65vCVxiOMDnTHrDfizx62T_HmXTWJQ/view?usp=sharing)
 
 ---
 
