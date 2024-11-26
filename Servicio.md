@@ -71,16 +71,14 @@ Este endpoint no requiere parámetros de entrada.
 
 #### **Ejemplo de Respuesta Exitosa**
 ```json
-[
-  {
-    "id": 1,
-    "title": "Boletín Agrícola 2024"
-  },
-  {
-    "id": 2,
-    "title": "Reporte Clima Q1"
-  }
-]
+{
+  "id": 1,
+  "title": "Boletín Agrícola 2024"
+},
+{
+  "id": 2,
+  "title": "Reporte Clima Q1"
+}
 ```
 
 ### **4. Descargar un boletín por ID**
