@@ -7,7 +7,7 @@
 ### **1. Inicio de sesión**
 - **URI**: `/auth/login`
 - **Método**: `POST`
-- **Descripción**: Permite a los usuarios iniciar sesión con sus credenciales. La ruta está conectada con el archivo `authController.js` y utiliza Knex para validar los usuario en la base de datos.
+- **Descripción**: Permite a los usuarios iniciar sesión con sus credenciales. La ruta está conectada con el archivo `authController.js` y utiliza Knex para validar a los usuario en la base de datos.
 
 #### **Parámetros de Entrada**
 | Parámetro   | Tipo   | Obligatorio | Descripción                           |
