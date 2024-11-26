@@ -106,7 +106,7 @@ Este endpoint no requiere parámetros de entrada.
 ### **5. Rutas protegidas para vistas**
 - **URI**:
   - `/dashboard/admin`: Vista para administradores.
-  - `/dashboard/maestro`: Vista para maestros.
+  - `/dashboard/maestro`: Vista para maestros (Bibliotecólogas).
 - **Método**: `GET`
 - **Descripción**: Carga las vistas protegidas correspondientes.
 
