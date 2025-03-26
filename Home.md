@@ -1,6 +1,6 @@
 # Wiki del proyecto
 
-#Semestre 2025-1
+# Semestre 2025-1
 
 
 
