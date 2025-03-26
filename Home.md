@@ -1,5 +1,12 @@
 # Wiki del proyecto
 
+#Semestre 2025-1
+
+
+
+
+
+# Semestre pasado 2024-2
 Los elementos del trabajo son los siguientes:
 
 * [Objetivos y criterios de éxito](https://github.com/SebaUSM/hito-1/wiki/Objetivos-y-Criterios-de-éxito)
