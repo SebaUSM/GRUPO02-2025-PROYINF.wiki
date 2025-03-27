@@ -1,1 +1,14 @@
-aquí va la autoevaluación de las alphas y de en qué estamos creemos que estamos.
+##Autoevaluación sobre los estados:
+* Sistema de Software:
+
+
+* Forma de trabajo:
+
+
+* Interesados:
+
+
+* Oportunidad:
+
+
+* Requisitos:
