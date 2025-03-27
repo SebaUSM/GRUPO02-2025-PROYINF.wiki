@@ -1,7 +1,7 @@
 # Wiki del proyecto
 
 # Semestre 2025-1
-* [Autoevaluación y Alphas]
+* [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
 
 
 
