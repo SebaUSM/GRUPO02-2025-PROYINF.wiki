@@ -23,11 +23,13 @@ Estado: "*Fundación establecida*" Al ser un grupo nuevo no hemos podido convers
 
 ### **Alphas prioritarios**
 
-* <u>Alfa 1</u>: Forma de trabajo, Es fundamental, ya que si consideramos que somos un equipo que se formó hace poco, no estamos al tanto de las afinidades que cada uno tiene con respecto al desarrollo de un proyecto de software. Además, al ser un proyecto que como grupo estamos continuando, es necesario que la totalidad de los integrantes entienda el funcionamiento y la construcción de la solución ya existente.
+* <u>Alfa 1</u>: **Forma de trabajo** Es fundamental, ya que si consideramos que somos un equipo que se formó hace poco, no estamos al tanto de las afinidades que cada uno tiene con respecto al desarrollo de un proyecto de software. Además, al ser un proyecto que como grupo estamos continuando, es necesario que la totalidad de los integrantes entienda el funcionamiento y la construcción de la solución ya existente.
 
 Medidas: Realizar reuniones con los participantes del proyecto para definir y establecer los parámetros del software y así delegar de la forma más adecuada cada tarea. Asimismo se llevará a cabo un documento el cual tendrá todos los cambios y avances realizados a las tareas designadas, de tal forma esto ayudará a la mejor gestión por parte de los integrantes a realizar dichas asignaciones. 
 
-* <u>Alfa 2</u>: Sistema de software, 
+* <u>Alfa 2</u>: **Sistema de software** Es el foco principal del proyecto, debido a que corresponde a la base de este, por lo que es necesario entenderlo y tener bien definidos y acotados los objetivos que se deben cumplir, ya que esto permitirá el correcto avance, desarrollo, y lanzamiento del Software.
+
+Medidas: Se establecerán encuentros organizacionales para revisar y recapitular el proyecto avanzado, y así continuar con las herramientas implementadas, permitiendo el desarrollo del Software en sus requerimientos críticos, garantizando su correcto funcionamiento. Asimismo se harán revisiones periódicas para verificar que lo construido esté alineado con la visión que posee el cliente sobre el Software.
 
 
 
