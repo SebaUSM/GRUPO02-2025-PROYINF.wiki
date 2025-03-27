@@ -1,15 +1,22 @@
 ### Autoevaluación sobre los estados
-* Oportunidad:
-** aaa
-* Interesado:
+* #### Oportunidad
+Estado:
 
-* Requisito:
+* #### Interesado
+Estado:
 
-* Sistema de software:
+* #### Requisito
+Estado:
 
-* Trabajo:
+* #### Sistema de software
+Estado: 
 
-* Equipo:
+* #### Trabajo
+Estado: 
 
-* Forma de trabajo:
+* #### Equipo
+Estado: *Formado* somos un equipo recién conformado que aún no tiene roles comprendidos, pero que ya se han ido delegando responsabilidades entre los miembros a través de mecanismos de comunicación (como Discrod, Whatsapp).
+
+* #### Forma de trabajo
+Estado: 
 
