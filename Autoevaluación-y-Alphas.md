@@ -1,0 +1,1 @@
+aquí va la autoevaluación de las alphas y de en qué estamos creemos que estamos.
