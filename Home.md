@@ -2,7 +2,7 @@
 
 # Semestre 2025-1
 * [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
-
+* [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
 
 
 
