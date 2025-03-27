@@ -1,6 +1,6 @@
 ### Autoevaluación sobre los estados
 * #### Oportunidad
-Estado:
+Estado: *Abordado* En cuanto al proyecto del semestre pasado si bien se plantearon soluciones estas no están producidas, lo que nos lleva al acuerdo de que no vale la pena desplegarlo.
 
 * #### Interesado
 Estado:
