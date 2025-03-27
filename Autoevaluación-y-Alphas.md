@@ -1,14 +1,15 @@
-### Autoevaluación sobre los estados:
-* Sistema de Software:
+### Autoevaluación sobre los estados
+* Oportunidad:
 
+* Interesado:
+
+* Requisito:
+
+* Sistema de software:
+
+* Trabajo:
+
+* Equipo:
 
 * Forma de trabajo:
 
-
-* Interesados:
-
-
-* Oportunidad:
-
-
-* Requisitos:
