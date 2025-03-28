@@ -7,15 +7,15 @@ Aquí tiene que ir lo de los riesgos.
 
 | **Riesgo** | **Estado actual** | **Identificación del riesgo** | **Medidas de mitigación** |
 |------------|-------------------|-------------------------------|---------------------------|
-| Falta de experiencia en el equipo |  |  |  |
+| Falta de experiencia en el equipo | Posible |  |  |
 
 | **Riesgo** | **Estado actual** | **Identificación del riesgo** | **Medidas de mitigación** |
 |------------|-------------------|-------------------------------|---------------------------|
-| Vulnerabilidades en el código |  |  |  |
+| Vulnerabilidades en el código | Probable |  |  |
 
 | **Riesgo** | **Estado actual** | **Identificación del riesgo** | **Medidas de mitigación** |
 |------------|-------------------|-------------------------------|---------------------------|
-| Dependencia de servicios de terceros |  |  |  |
+| Dependencia de servicios de terceros | Posible |  |  |
 
 
 ### Priorización de riesgos
