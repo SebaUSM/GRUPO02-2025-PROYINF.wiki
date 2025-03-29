@@ -1,6 +1,6 @@
 ### Identificación de riesgos
 
-| **Riesgo** |  **Identificación del riesgo** | **Impacto** | **probabilidad de ocurrencia** |**Medidas de mitigación** | **Estado** | **Exposición** |
+| **Riesgo** |  **Identificación del riesgo** | **Impacto** | **Probabilidad de ocurrencia** |**Medidas de mitigación** | **Estado** | **Exposición** |
 |------------|--------------------------------|-------------|--------------------------------|--------------------------|------------| ---------------|
 | Asignación ineficiente de tareas | **Debido a la** falta de metodología definida, **puede ocurrir que** las tareas no se asignen correctamente ni se realicen en los tiempos adecuados, **lo que provocaría** problemas en el desarrollo y la entrega incompleta del proyecto | Alto |  Media |Implementar reuniones de planificación y utilizar herramientas de gestión de tareas | Activo | Media |  
 | Vulnerabilidades en el código | **Debido a la** falta de revisiones de seguridad y la ausencia de pruebas para detectar la vulnerabilidad, **puede ocurrir que** el código contenga fallas explotables por atacantes externos, **lo que provocaría** riesgos de seguridad que comprometan la integridad y confidencialidad del sistema | Alto | Media | Realizar análisis de seguridad y aplicar buenas prácticas en el desarrollo del Software | Activo | Media |
