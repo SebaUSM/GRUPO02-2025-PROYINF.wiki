@@ -1,4 +1,4 @@
-### Identificación de riesgos.
+### Identificación de riesgos
 
 | **Riesgo** |  **Identificación del riesgo** | **Impacto** | **probabilidad de ocurrencia** |**Medidas de mitigación** | **Estado** |
 |------------|--------------------------------|-------------|--------------------------------|--------------------------|------------|
