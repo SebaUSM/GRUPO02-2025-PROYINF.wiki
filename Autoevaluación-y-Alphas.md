@@ -9,7 +9,7 @@ Estado: "*Valor establecido*" Debido a que solo tenemos un interesado, sin tener
 Estado: "*Acotados*" No pudimos tener información sobre qué es lo mínimo o prioritario de lo que el cliente necesita, tan solo nos podíamos basar en supuestos.
 
 * #### Sistema de software
-Estado: "*Demostrable*" Tenemos la arquitectura seleccionada, se puede desplegar el software, mas falla en la búsqueda y generación de boletines siendo este un requerimiento crítico.
+Estado: "*Demostrable*" Tenemos la arquitectura seleccionada, se puede desplegar el software, más falla en la búsqueda y generación de boletines siendo este un requerimiento crítico.
 
 * #### Trabajo
 Estado: "*Bajo control*" No tenemos forma de cuantificar el avance de nuestro proyecto debido a que hemos comenzado uno nuevo. 
