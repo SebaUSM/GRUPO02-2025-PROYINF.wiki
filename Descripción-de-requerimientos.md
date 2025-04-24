@@ -1,4 +1,5 @@
 ***Descripción del Proceso del Sistema de Vigilancia Científica Agrícola***
+
 El sistema propuesto tiene como objetivo facilitar la creación, personalización y publicación de boletines web dirigidos al sector agrícola, integrando de forma automatizada y eficiente distintas fuentes de información científica y climática. El proceso completo se compone de las siguientes etapas principales:
 
 **1. Recopilación de Datos**
