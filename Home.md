@@ -1,7 +1,7 @@
 # Wiki del proyecto
 
 # Semestre 2025-1
-* [Objetivos y criterios de éxito (Actualizados)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Objetivos-y-criterios-de-éxito-(Actualizados))
+* [Objetivos y criterios de éxito (Actualizado)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Objetivos-y-criterios-de-éxito-(Actualizados))
 * [Actores relevantes y Diagrama de contexto (Actualizados)]()
 * [Modelo de Dominio (Actualizado)]()
 * [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
