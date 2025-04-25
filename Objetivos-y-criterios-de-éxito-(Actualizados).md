@@ -11,4 +11,4 @@ Se utilizará un sistema de inteligencia artificial (VIGIFIA), con el fin de sel
 * El software es intuitivo para los empleados de FIA, donde cada sección de la pagina es de fácil acceso y explícita.
 * La redacción acorde a los parámetros establecido es evaluada a través de revisiones de calidad de boletines por el directorio usando el software.
 * Grado de satisfacción del cliente: En relación a los requerimientos funcionales solicitados (Facilidad de uso, Tiempo de respuesta, etc).
-* Grado de satisfacción de los usuarios: En relación a qué tan práctica es la información presente en los boletines.oncha
+* Grado de satisfacción de los usuarios: En relación a qué tan práctica es la información presente en los boletines.
