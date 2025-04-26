@@ -2,7 +2,7 @@
 
 # Semestre 2025-1
 * [Objetivos y criterios de éxito (Actualizado)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Objetivos-y-criterios-de-éxito-(Actualizados))
-* [Actores relevantes y Diagrama de contexto (Actualizados)]()
+* [Actores relevantes y Diagrama de contexto (Actualizados)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto-(Actualizados-2025-‐-1))
 * [Modelo de Dominio (Actualizado)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Modelo-de-Dominio-(Actualizado-2025‐1))
 * [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
 * [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
