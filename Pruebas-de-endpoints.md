@@ -38,6 +38,17 @@ Este endpoint simula el proceso de respaldo automático del sistema VIGIFIA, que
 
 ---
 
+### Framework y Organización (Endpoint de respaldo)
+
+- **Lenguaje utilizado:** Python  
+- **Framework:** unittest  
+- **Estructura:**
+  - Clase `TestRespaldo` prueba los escenarios funcionales  
+  - Métodos separados para respaldo y notificación  
+  - Uso de `setUpClass()` y `tearDownClass()` para setup y cleanup
+
+---
+
 ### Código de ejecución en Python
 
 ```python
@@ -125,6 +136,17 @@ Este endpoint notifica al administrador de la plataforma VIGIFIA el resultado de
 
 - Valores frontera:
   - Simulación inmediata tras cada tipo de respaldo (éxito o error)
+
+---
+
+### Framework y Organización (Endpoint de notificación)
+
+- **Lenguaje utilizado:** Python  
+- **Framework:** unittest  
+- **Estructura:**
+  - Método `notificar_admin()` representa el segundo endpoint  
+  - Incluido en la clase `SistemaRespaldo`  
+  - Pruebas unitarias específicas para cada caso
 
 ---
 
