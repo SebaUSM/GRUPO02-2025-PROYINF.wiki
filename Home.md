@@ -7,7 +7,7 @@
 * [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
 * [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
 * [Descripción de requerimientos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Descripci%C3%B3n-de-procesos)
-* [Pruebas de endpoints]()
+* [Pruebas de endpoints](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints)
 
 
 
