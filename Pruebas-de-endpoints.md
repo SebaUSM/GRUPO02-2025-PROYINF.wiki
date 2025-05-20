@@ -1,4 +1,4 @@
-# 📌 Pruebas de Endpoints
+# Pruebas de Endpoints
 
 Este documento presenta las pruebas realizadas para los endpoints seleccionados, detallando su funcionamiento, pruebas unitarias, clases de equivalencia y resultados esperados.
 
