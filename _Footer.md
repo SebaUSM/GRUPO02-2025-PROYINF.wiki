@@ -1,5 +1,5 @@
 |Nombre de grupo| Fecha de registro | HU | Nombre tarea | Ámbito de tarea | Actividad                                                            | Tiempo estimado | Integrantes participantes |
-| | -------- | --- | -------------------------------------------------------------------- | --------------- | ------------------------- |
+| | -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
 | | \[13/05] | | | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | |
 | | \[/05] | | | Implementación del código para nueva historia de usuario             | 3 horas         | |
 | | \[/05] | | | Diseño y ejecución de pruebas funcionales (dos por endpoint)         | 2 horas         | |
