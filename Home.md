@@ -9,7 +9,7 @@
 * [Descripción de requerimientos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Descripci%C3%B3n-de-procesos)
 * [Pruebas de endpoints (Simulación Python)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints)
 * [Pruebas de endpoints (Javascript)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints-(Javascript))
-* [Registro del trabajo (https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo))
+* [Registro del trabajo](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
 
 # Semestre pasado 2024-2
 Los elementos del trabajo son los siguientes:
