@@ -1,11 +1,14 @@
 Se llevo a cabo:
 
-|Nombre de grupo| Fecha de registro | HU | Nombre tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | Ámbito de tarea |
+|Nombre de grupo| Fecha de registro | HU | Nombre tarea |Ámbito de tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | 
 | --------| -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
-| Grupo 02 | \[13/05] | | | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | Análisis |
-| Grupo 02| \[/05] | | | Implementación del código para nueva historia de usuario             | 8 horas         | Desarrollo |
-| Grupo 02| \[/05] | | | Diseño y ejecución de pruebas funcionales (dos por endpoint)         | 2 horas         | |
-| Grupo 02 | \[/05] | | | Implementación de pruebas unitarias con 'unittest'                  | 2 horas           | Desarrollo |
-| Grupo 02 | \[/05] | | | Validación de clases de equivalencia y valores frontera              | 1 hora          | |
-| Grupo 02| \[/05] | | | Documentación del trabajo y evidencias (capturas, tablas, etc.)      | 1 hora y 30 min       | |
-| Grupo 02| \[/05] | | | Subida al repositorio y verificación de cumplimiento de formalidades | 30 min       | |
+| Grupo 02 | 16/5/2025 | HUB02: Notificaciones de actualizaciones| Análisis de endpoints | Análisis | Selección y visualización de HU y sus endpoints a testear| 1|
+| Grupo 02 | 16/5/2025 | HUB02: Notificaciones de actualizaciones| Desarrollo de la HU de alertas| Desarrollo     | Implementación del endpoint para enviar notificaciones al usuario por email o plataforma.          | 6 |
+| Grupo 02| 17/5/2025 | HUB02: Notificaciones de actualizaciones | Generaciones de resumen de cambios|  Desarrollo | Programción de función que resume los cambios y los incluye en las notificaciones. | 6 |
+| Grupo 02| 19/5/2025 | HUB02: Notificaciones de actualizaciones | Pruebas unitarias | Prueba       | Desarrollo de pruebas unittest para verificar conficiones de activación y formato del mensaje.       | 5|
+| Grupo 02 | 20/5/2025] | HUB02: Notificaciones de actualizaciones | Registro de trabajo | Documentación                  | Documentación del flujo de alertas, pruebas realizadas y carga de evidencias al repositorio.          | 3 |
+| Grupo 02 | 16/5/2025 | HUB06: Respaldo de datos y boletines | Análisis de la HU | Análisis | Selección y visualización de HU y sus endpoints a testear| 1|
+| Grupo 02 | 16/5/2025 | HUB06: Respaldo de datos y boletines | Desarrollo del proceso de respaldo | Desarrollo     | Programación del endpoint para ejecutar respaldo automático cada 24h si el sistema está operativo.       | 7 |
+| Grupo 02| 16/05/2025 | HUB06: Respaldo de datos y boletines | Notificación del resultado del respaldo | Desarrollo    | Implementación de envío de notificación automática indicando si el respaldo fue exitoso o fallido.       |5 |
+| Grupo 02| 17/5/2025 | HUB06: Respaldo de datos y boletines | Pruebas unitarias| Pruebas | Implementación de pruebas con unittest para validar periodicidad y comportamiento de la lógica.       | 5|
+| Grupo 02| 20/5/2025 | HUB06: Respaldo de datos y boletines | Registro de trabajo | Documentación  | Redacción del informa de implementación y verificación de requisitos, con captura de pruebas y logs.    | 3|
