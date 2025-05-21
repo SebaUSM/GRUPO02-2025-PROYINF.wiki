@@ -1,6 +1,6 @@
 |Nombre de grupo| Fecha de registro | HU | Nombre tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | Ámbito de tarea |
 | --------| -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
-| Grupo 02 | \[13/05] | | | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | |
+| Grupo 02 | \[13/05] | | | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | Análisis |
 | Grupo 02| \[/05] | | | Implementación del código para nueva historia de usuario             | 3 horas         | |
 | Grupo 02| \[/05] | | | Diseño y ejecución de pruebas funcionales (dos por endpoint)         | 2 horas         | |
 | Grupo 02 | \[/05] | | | Implementación de pruebas unitarias con 'unitest'                  | 2 horas           | |
