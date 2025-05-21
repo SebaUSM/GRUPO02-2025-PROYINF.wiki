@@ -1,0 +1,9 @@
+| Fecha    | Actividad                                                            | Tiempo estimado | Integrantes participantes |
+| -------- | -------------------------------------------------------------------- | --------------- | ------------------------- |
+| \[13/05] | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | |
+| \[/05] | Implementación del código para nueva historia de usuario             | 3 horas         | |
+| \[/05] | Diseño y ejecución de pruebas funcionales (dos por endpoint)         | 2 horas         | |
+| \[/05] | Implementación de pruebas unitarias con 'unitest'                  | 2 horas           | |
+| \[/05] | Validación de clases de equivalencia y valores frontera              | 1 hora          | |
+| \[/05] | Documentación del trabajo y evidencias (capturas, tablas, etc.)      | 1.5 horas       | |
+| \[/05] | Subida al repositorio y verificación de cumplimiento de formalidades | 0.5 horas       | |
