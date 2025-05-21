@@ -7,8 +7,7 @@
 * [Autoevaluación y Alphas](https://github.com/SebaUSM/GRUPO11-2024-PROYINF/wiki/Autoevaluación-y-Alphas)
 * [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
 * [Descripción de requerimientos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Descripci%C3%B3n-de-procesos)
-* [Pruebas de endpoints (Simulación Python)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints-(Simulaci%C3%B3n-python))
-* [Pruebas de endpoints (Javascript)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints-(Javascript))
+* [Pruebas de endpoints](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints-(Simulaci%C3%B3n-python))
 * [Registro del trabajo](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
 
 # Semestre pasado 2024-2
