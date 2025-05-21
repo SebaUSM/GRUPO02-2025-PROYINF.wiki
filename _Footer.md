@@ -1,4 +1,4 @@
-|Nombre de grupo| Fecha de registro | HU | Nombre tarea | Actividad |  Tiempo estimado (HH)                                                         | Ámbito de tarea |
+|Nombre de grupo| Fecha de registro | HU | Nombre tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | Ámbito de tarea |
 | --------| -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
 | Grupo 02 | \[13/05] | | | Selección de endpoints funcionales y definición de HU asociadas      | 1 hora          | |
 | Grupo 02| \[/05] | | | Implementación del código para nueva historia de usuario             | 3 horas         | |
