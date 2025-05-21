@@ -8,7 +8,7 @@
 * [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
 * [Descripción de requerimientos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Descripci%C3%B3n-de-procesos)
 * [Pruebas de endpoints (Simulación Python)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints)
-* [Pruebas de endpoints (Javascript)]()
+* [Pruebas de endpoints (Javascript)](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints-(Javascript))
 
 
 # Semestre pasado 2024-2
