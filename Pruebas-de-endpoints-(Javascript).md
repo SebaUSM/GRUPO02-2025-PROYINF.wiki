@@ -54,7 +54,7 @@ Este documento presenta las pruebas realizadas para los endpoints seleccionados,
 
 ---
 
-### Código de ejecución en Python
+### Código de ejecución en Javascript
 
 ```python
 import unittest
