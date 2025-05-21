@@ -37,8 +37,6 @@ Este endpoint devuelve el contenido del respaldo más reciente guardado en la ca
 
 ---
 
-### Pruebas Unitarias (Simulación en Python)
-
 #### Prueba 1: Último respaldo disponible
 | Input | Output Esperado | Contexto |
 |-------|------------------|----------|
