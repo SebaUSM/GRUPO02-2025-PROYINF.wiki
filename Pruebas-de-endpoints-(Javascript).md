@@ -5,7 +5,7 @@ Este documento presenta las pruebas realizadas para los endpoints seleccionados,
 ## Endpoint 1: 
 
 ### Descripción
-Escribe aquí lo que hace
+
 
 ### URI y Método
 - **URI:** `/backup/trigger`
@@ -36,7 +36,7 @@ Escribe aquí lo que hace
 
 - Clases de equivalencia:
   - Respaldo exitoso (sistema operativo normal, sin errores)
-  - Respaldo fallido (error de escritura, falta de espacio, etc.)
+  - Respaldo fallido (error de conexión)
 
 - Valores frontera:
   - Se simula la ejecución justo al cumplir 24h desde el último respaldo
@@ -45,7 +45,7 @@ Escribe aquí lo que hace
 
 ### Framework y Organización (Endpoint de respaldo)
 
-- **Lenguaje utilizado:** Python  
+- **Lenguaje utilizado:** JavaScript 
 - **Framework:** unittest  
 - **Estructura:**
   - Clase `TestRespaldo` prueba los escenarios funcionales  
