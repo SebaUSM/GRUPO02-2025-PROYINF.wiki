@@ -3,9 +3,8 @@ Los concerns identificados generan una serie de requisitos no funcionales que af
 
 ---
 
-
 ###  Availability
-Concern 1: Notificaciones de actualizaciones
+**Concern 1: Notificaciones de actualizaciones**
 
 
 Requisitos derivados del diseño:
@@ -30,7 +29,7 @@ Requisitos derivados del diseño:
 
 
 ### Security
-Concern 2: Sistema de encriptación de contraseñas
+**Concern 2: Sistema de encriptación de contraseñas**
 
 
 Requisitos derivados del diseño:
@@ -51,7 +50,7 @@ Requisitos derivados del diseño:
 
 
 ### Availability
-Concern 3: Respaldo de datos y boletines
+**Concern 3: Respaldo de datos y boletines**
 
 
 Requisitos derivados del diseño:
