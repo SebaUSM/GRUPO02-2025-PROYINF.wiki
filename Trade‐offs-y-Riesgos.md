@@ -19,7 +19,7 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 
 ---
 
-### ⚠️ Riesgos
+### Riesgos
 
 - **Riesgo 1:** Pérdida de mensajes si el destinatario está desconectado y no existen colas persistentes ni lógica de reintento implementada correctamente.
 
