@@ -63,3 +63,34 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 - **Riesgo 5:** Logs mal gestionados pueden almacenar datos sensibles o habilitar accesos indebidos si no se protegen adecuadamente.
 
 ---
+## Availability: Respaldo de datos y boletines
+
+### Trade-offs
+
+- **Frecuencia de respaldos vs. Consumo de recursos**  
+  Respaldos frecuentes aseguran mayor protección ante fallos, pero pueden generar alta carga en disco, CPU y red, especialmente en sistemas con grandes volúmenes de datos.
+
+- **Seguridad de almacenamiento vs. Accesibilidad**  
+  Almacenar los respaldos en ubicaciones cifradas y replicadas aumenta la seguridad, pero puede dificultar la recuperación rápida si no se configuran correctamente los accesos o si hay problemas de sincronización.
+
+- **Automatización vs. Control manual**  
+  Automatizar completamente el respaldo reduce el riesgo de error humano, pero puede ocultar fallos si no se implementa monitoreo y validación de los procesos de backup.
+
+- **Pruebas de restauración vs. Disponibilidad en tiempo real**  
+  Ejecutar pruebas de recuperación de datos es esencial para validar los respaldos, pero estas pruebas pueden requerir entornos adicionales o incluso causar interrupciones si se ejecutan en producción.
+
+---
+
+### Riesgos
+
+- **Riesgo 1:** Pérdida irreversible de información si el sistema de respaldos falla y no existen validaciones ni redundancia.
+
+- **Riesgo 2:** Fallas en la recuperación de datos si los respaldos no son consistentes, están incompletos o se encuentran corruptos al momento de usarse.
+
+- **Riesgo 3:** Brechas de seguridad si los respaldos no están cifrados o se almacenan en ubicaciones no seguras o accesibles por terceros no autorizados.
+
+- **Riesgo 4:** Retrasos en la restauración que afectan la disponibilidad del sistema si no existen procedimientos documentados o pruebas previas de recuperación.
+
+- **Riesgo 5:** Sobrecarga del sistema durante el proceso de respaldo, lo que puede generar lentitud o interrupciones si no se realiza en horarios planificados.
+
+---
