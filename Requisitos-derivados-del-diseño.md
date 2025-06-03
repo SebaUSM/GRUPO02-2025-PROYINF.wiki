@@ -24,3 +24,24 @@ Los concerns identificados generan una serie de requisitos no funcionales que af
 
 ---
 
+
+###  Availability
+Concern 1: Notificaciones de actualizaciones
+
+
+Requisitos derivados del diseño:
+
+1. El sistema debe garantizar que las notificaciones de actualización se entreguen en tiempo real a todos los destinatarios relevantes.
+   - Cumplido mediante WebSockets o RabbitMQ, que permiten comunicaciones asincrónicas en tiempo real.
+
+2. El sistema debe asegurar la entrega de las notificaciones incluso si el destinatario no está conectado en el momento del envío.
+   - Se necesitan colas persistentes con lógica de reintento automático y almacenamiento temporal de mensajes.
+
+3. El sistema debe monitorear el estado de entrega de cada notificación enviada.
+   - Es recomendable integrar herramientas de observabilidad como Prometheus o Elastic Stack para lograrlo.
+
+4. El sistema debe garantizar la alta disponibilidad del canal de notificaciones.
+   - RabbitMQ en clúster o balanceo de carga en WebSocket asegurarán disponibilidad continua.
+
+5. El sistema debe evitar la duplicación o pérdida de mensajes en caso de fallas de red o reconexiones.
+   - Requiere implementación de mecanismos de idempotencia y confirmaciones (ACKs).
