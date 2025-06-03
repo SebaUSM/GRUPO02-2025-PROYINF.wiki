@@ -8,7 +8,8 @@
 * [Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Riesgos)
 * [Descripción de requerimientos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Descripci%C3%B3n-de-procesos)
 * [Pruebas de endpoints](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints)
-* [Registro del trabajo](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
+* [Registro del trabajo - Hito 3](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
+* [Concerns]()
 
 # Semestre pasado 2024-2
 Los elementos del trabajo son los siguientes:
