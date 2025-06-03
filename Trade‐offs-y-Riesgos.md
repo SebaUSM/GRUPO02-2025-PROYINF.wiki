@@ -45,7 +45,7 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 - **Modularidad de autenticación vs. Complejidad arquitectónica**  
   Separar el módulo de autenticación del resto del sistema mejora la mantenibilidad y el aislamiento de fallos, pero implica más componentes que coordinar y asegurar correctamente.
 
-- **Auditoría vs. Privacidad y almacenamiento**  
+- **Autenticación vs. Privacidad y almacenamiento**  
   Registrar intentos fallidos de autenticación es esencial para detectar ataques, pero debe hacerse con cuidado para no almacenar datos sensibles ni violar principios de minimización de datos o privacidad.
 
 ---
