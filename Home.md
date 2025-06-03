@@ -10,7 +10,7 @@
 * [Pruebas de endpoints](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-endpoints)
 * [Registro del trabajo - Hito 3](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
 * [Concerns, Atributos de calidad y Decisiones de arquitectura](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Concerns,-Atributos-de-calidad-y-Decisiones-de-arquitectura)
-* [Requisitos derivados del diseño](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Requisitos-Derivados-del-Dise%C3%B1o)
+* [Requisitos derivados del diseño](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Requisitos-derivados-del-dise%C3%B1o)
 * [Trade-offs y Riesgos]()
 * [Registro del Trabajo - Hito 4]()
 
