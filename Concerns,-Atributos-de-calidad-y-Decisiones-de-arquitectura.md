@@ -16,12 +16,12 @@ En esta sección se identifican y analizan tres concerns principales junto con s
 
 ### Concern 2: Sistema de encriptación de contraseñas.
 
-- **Atributo de calidad asociado:** *Performance*
-- **Impacto:** Afecta decisiones relacionadas con la eficiencia en el procesamiento de solicitudes, el manejo de carga y la priorización de recursos.
+- **Atributo de calidad asociado:** *Security*
+- **Impacto:** El manejo inadecuado de contraseñas pone en riesgo la confidencialidad y seguridad del sistema. Si las contraseñas se almacenan sin encriptar o con técnicas débiles, alguien podría comprometer la plataforma ante una brecha lo que afecta directamente a la confianza de los usuarios y la integridad del sistema.
 - **Decisión arquitectónica:** 
-  - Uso de cachés para reducir tiempos de acceso.
-  - Procesamiento asincrónico para mejorar la concurrencia.
-  - Balanceo de carga para distribuir eficientemente las solicitudes.
+  - Utilizar funciones de hashing seguro como bcrypt, scrypt o Argon2, en lugar de técnicas obsoletas como MD5 o SHA-1.
+  - Transmisión segura mediante HTTPS obligatorio.
+  - Separación de responsabilidades mediante un módulo de autenticación dedicado.
 
 ---
 
