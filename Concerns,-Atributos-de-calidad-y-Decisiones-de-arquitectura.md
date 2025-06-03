@@ -28,11 +28,12 @@ En esta sección se identifican y analizan tres concerns principales junto con s
 ### Concern 3: Respaldo de datos y boletines.
 
 - **Atributo de calidad asociado:** *Availability*
-- **Impacto:** Requiere diseñar el sistema con tolerancia a fallos y mecanismos de recuperación ante eventos inesperados.
+- **Impacto:**  La generación de respaldos periódicos garantiza que el sistema pueda recuperarse y mantenerse disponible para los usuarios tras un error o pérdida de datos.
 - **Decisión arquitectónica:** 
-  - Réplicas de servicios para alta disponibilidad.
-  - Detección y manejo automático de fallos.
-  - Logs de auditoría para facilitar diagnóstico y recuperación.
+  - Respaldos automáticos cada 24 horas.
+  - Almacenamiento seguro y accesible.
+  - Notificación al administrador sobre éxito o fallo del respaldo.
+
 
 ---
 
