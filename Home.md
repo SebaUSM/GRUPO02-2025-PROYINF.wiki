@@ -11,7 +11,7 @@
 * [Registro del trabajo - Hito 3](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo)
 * [Concerns, Atributos de calidad y Decisiones de arquitectura](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Concerns,-Atributos-de-calidad-y-Decisiones-de-arquitectura)
 * [Requisitos derivados del diseño](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Requisitos-derivados-del-dise%C3%B1o)
-* [Trade-offs y Riesgos]()
+* [Trade-offs y Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Trade%E2%80%90offs-y-Riesgos)
 * [Registro del Trabajo - Hito 4]()
 
 # Semestre pasado 2024-2
