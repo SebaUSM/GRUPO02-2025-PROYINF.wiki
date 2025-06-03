@@ -15,7 +15,7 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
   Integrar herramientas como Prometheus o Elastic Stack para monitorear el estado de entrega permite detectar fallos, pero puede generar sobrecarga si el volumen de eventos es alto y no se optimiza el logging y sus métricas correspondientes.
 
 - **Alta disponibilidad vs. Costos de infraestructura**  
-  Ejecutar servicios como RabbitMQ en clúster o balanceo de carga en WebSocket requiere más recursos, aumenta los costos operacionales y puede demandar personal adicional para su mantenimiento.
+  Ejecutar servicios como RabbitMQ en clúster o balanceo de carga en WebSocket requiere de más recursos, lo cual aumenta los costos operacionales y puede demandar personal adicional para su mantenimiento.
 
 ---
 
