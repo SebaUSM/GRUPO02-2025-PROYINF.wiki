@@ -1,4 +1,3 @@
-## Concerns, Atributos de Calidad y Decisiones de Arquitectura
 
 En esta sección se identifican y analizan tres concerns principales junto con su impacto en los atributos de calidad del sistema y las decisiones arquitectónicas tomadas:
 
