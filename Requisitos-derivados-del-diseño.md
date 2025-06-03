@@ -25,6 +25,7 @@ Requisitos derivados del diseño:
 5. El sistema debe evitar la duplicación o pérdida de mensajes en caso de fallas de red o reconexiones.
    - Requiere implementación de mecanismos de idempotencia y confirmaciones (ACKs).
 
+
 ---
 
 
@@ -45,3 +46,21 @@ Requisitos derivados del diseño:
 
 4. El sistema debe registrar intentos de acceso no autorizados o fallidos relacionados con autenticación.
    - No contemplado originalmente. Se debe añadir un módulo de auditoría con logs de acceso y alertas de seguridad.
+
+---
+
+
+### Availability
+Concern 3: Respaldo de datos y boletines
+
+
+Requisitos derivados del diseño:
+
+1. El sistema debe generar respaldos automáticos con una frecuencia mínima diaria.
+   - Cumplido mediante la automatización de backups cada 24 horas.
+
+2. El sistema debe almacenar los respaldos en una ubicación segura y accesible en caso de recuperación.
+   - Debe garantizarse que el almacenamiento esté cifrado y replicado.
+
+3. El sistema debe permitir la recuperación rápida y confiable de los datos a partir de los respaldos.
+   - Es necesario incluir pruebas periódicas de restauración para verificar que los respaldos pueden ser usados efectivamente en caso de fallo.
