@@ -23,5 +23,3 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 - **Riesgo 3:** La falta de pruebas automatizadas específicas para atributos no funcionales (como rendimiento o disponibilidad) puede ocultar problemas hasta fases tardías del desarrollo.
 
 ---
-
-> Para mitigar estos riesgos, se ha planificado incorporar monitoreo, testing automatizado no funcional y validación continua de decisiones arquitectónicas mediante revisión en retrospectivas ágiles.
