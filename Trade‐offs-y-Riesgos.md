@@ -33,3 +33,33 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 
 ---
 ## Security: Sistema de encriptación de contraseñas
+
+### Trade-offs
+
+- **Seguridad vs. Rendimiento**  
+  Algoritmos de hashing robustos como bcrypt, scrypt o Argon2 aumentan significativamente la seguridad, pero requieren mayor tiempo y recursos de CPU en comparación con algoritmos más simples.
+
+- **Seguridad vs. Experiencia del usuario**  
+  Forzar HTTPS, redireccionamientos y validaciones estrictas puede introducir una pequeña latencia adicional y complejidad para usuarios con configuraciones antiguas o dispositivos no actualizados.
+
+- **Modularidad de autenticación vs. Complejidad arquitectónica**  
+  Separar el módulo de autenticación del resto del sistema mejora la mantenibilidad y el aislamiento de fallos, pero implica más componentes que coordinar y asegurar correctamente.
+
+- **Auditoría vs. Privacidad y almacenamiento**  
+  Registrar intentos fallidos de autenticación es esencial para detectar ataques, pero debe hacerse con cuidado para no almacenar datos sensibles ni violar principios de minimización de datos o privacidad.
+
+---
+
+### Riesgos
+
+- **Riesgo 1:** Almacenamiento inseguro de contraseñas si no se aplica un algoritmo de hashing actualizado y con salting, exponiendo al sistema a ataques de fuerza bruta u obtención de hashes.
+
+- **Riesgo 2:** Interceptación de credenciales si no se usa HTTPS de forma obligatoria en todas las rutas, incluyendo APIs y formularios.
+
+- **Riesgo 3:** Ataques de fuerza bruta o repetidos sin detección si no se implementa un módulo de auditoría con registros de intentos fallidos y alertas.
+
+- **Riesgo 4:** Acoplamiento indebido del módulo de autenticación con otras partes del sistema, lo cual puede generar dependencias circulares o vulnerabilidades al escalar o actualizar.
+
+- **Riesgo 5:** Logs mal gestionados pueden almacenar datos sensibles o habilitar accesos indebidos si no se protegen adecuadamente.
+
+---
