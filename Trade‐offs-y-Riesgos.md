@@ -6,7 +6,7 @@ En esta sección se presentan los principales trade-offs y riesgos identificados
 ### Trade-offs
 
 - **Disponibilidad vs. Complejidad del sistema**  
-  Implementar mecanismos como colas persistentes, lógica de reintento, balanceo de carga y control de idempotencia mejora la disponibilidad, pero añade complejidad arquitectónica, técnica y operativa.
+  Implementar mecanismos como colas persistentes, lógica de reintento, balanceo de carga y control de idempotencia mejora la disponibilidad, pero añade complejidad arquitectónica, tanto en su técnica como operatividad.
 
 - **Entrega garantizada vs. Latencia**  
   Asegurar la entrega de todas las notificaciones, incluso en caso de fallos, requiere confirmaciones (ACKs), almacenamiento temporal y reintentos, lo que puede aumentar la latencia promedio de entrega.
