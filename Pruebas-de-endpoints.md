@@ -69,6 +69,20 @@ Este endpoint devuelve el contenido del respaldo más reciente guardado en la ca
 
 ---
 
+### Screenshots de las pruebas realizadas
+## Todos los endpoints con su contexto y respuesta esperada OK.
+![image](https://github.com/user-attachments/assets/e9c11126-452f-4282-8da0-775c13ccc3ff)
+
+## Intento de obtener el último backup, pero este se encuentra "corrupto" (Algunos nombres de las columnas fueron alterados)
+![image](https://github.com/user-attachments/assets/f855fc82-8e55-4710-90ae-d7e99879e527)
+
+Nos hubiera gustado realizar pruebas a la implementación del envío de notificaciones por medio de correo electrónico, pero debido a que esto fue implementado en JSON, unittest no nos permitió realizar dichas pruebas.
+
+
+
+
+---
+
 ### Código de ejecución en Python
 
 ```import unittest
