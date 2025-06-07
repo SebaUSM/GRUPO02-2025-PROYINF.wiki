@@ -7,4 +7,5 @@ Se llevo a cabo:
 | Grupo 02 | 02/06/2025 | Ninguna | Ninguna | Concerns | Identificación de Concerns, Atributos de Calidad y Decisiones de Arquitectura relevantes para el sistema | 3 |
 | Grupo 02 | 02/06/2025 | Ninguna| Ninguna| Requisitos derivados del diseño | Derivación de requisitos técnicos y funcionales a partir de los concerns y atributos de calidad identificados | 2 |
 | Grupo 02| 02/06/2025 | Ninguna | Ninguna | Trade-offs y Riesgos | Análisis de decisiones de arquitectura, considerando sus ventajas, desventajas, trade-offs y riesgos asociados | 2 |
-| Grupo 02| 04/06/2025 | Ninguna | Ninguna | Evaluación de HUs | Análisis de decisiones de arquitectura, considerando sus ventajas, desventajas, trade-offs y riesgos asociados | 3 |
+| Grupo 02 | 04/06/2025 | Ninguna | Evaluación de funcionalidades | Evaluación de HUs | Análisis del cumplimiento de las HUs implementadas en función de las decisiones arquitectónicas tomadas, considerando ventajas, desventajas, trade-offs y riesgos identificados | 3 |
+
