@@ -1,7 +1,5 @@
 Se realizo lo siguiente:
 
-Se llevo a cabo:
-
 |Nombre de grupo| Fecha de registro | HU | Nombre tarea |Ámbito de tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | 
 | --------| -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
 | Grupo 02 | 02/06/2025 | Ninguna | Ninguna | Concerns | Identificación de Concerns, Atributos de Calidad y Decisiones de Arquitectura relevantes para el sistema | 3 |
