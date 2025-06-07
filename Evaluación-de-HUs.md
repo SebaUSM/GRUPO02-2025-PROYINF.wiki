@@ -8,7 +8,7 @@ Para evaluar el cumplimiento de los objetivos definidos en las Historias de Usua
 - **Resultado:**  
   Las notificaciones fueron entregadas correctamente mediante la infraestructura de colas. Se logró garantizar entrega en casos con y sin conexión del receptor, validando la resiliencia mediante reintentos. La observabilidad fue verificada con métricas expuestas.
 - **Impacto arquitectónico:**  
-  Se confirmó que la arquitectura basada en colas persistentes con reintentos, acuses de recibo (**ACKs**) e idempotencia, satisface el atributo de **Availability** definido como prioritario.
+  Se confirmó que la arquitectura basada en colas persistentes con reintentos, acuses de recibo e idempotencia, satisface el atributo de **Availability** definido como prioritario.
 
 ---
 
