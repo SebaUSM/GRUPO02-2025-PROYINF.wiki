@@ -1,8 +1,8 @@
 Se realizo lo siguiente:
 
-|Nombre de grupo| Fecha de registro | HU | Nombre tarea |Ámbito de tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | 
+| Nombre de grupo | Fecha de registro | Nombre tarea | Ámbito de tarea | Descripción de trabajo |  Tiempo estimado (HH)                                                         | 
 | --------| -------- | --- | --------------------------------- | ----------------------------------- | --------------- | ------------------------- |
-| Grupo 02 | 16/5/2025 | HUB02: Notificaciones de actualizaciones| Análisis de endpoints | Análisis | Selección y visualización de HU y sus endpoints a testear| 1|
+| Grupo 02 | 02/06/2025 | Ninguna| Concerns | Concerns, Atributos de calidad y Decisiones de arquitectura | Determinar concerns y su | 1|
 | Grupo 02 | 16/5/2025 | HUB02: Notificaciones de actualizaciones| Desarrollo de la HU de alertas| Desarrollo     | Implementación del endpoint para enviar notificaciones al usuario por email o plataforma.          | 6 |
 | Grupo 02| 17/5/2025 | HUB02: Notificaciones de actualizaciones | Generaciones de resumen de cambios|  Desarrollo | Programción de función que resume los cambios y los incluye en las notificaciones. | 6 |
 | Grupo 02| 19/5/2025 | HUB02: Notificaciones de actualizaciones | Pruebas unitarias | Prueba       | Desarrollo de pruebas unittest para verificar conficiones de activación y formato del mensaje.       | 5|
