@@ -26,6 +26,6 @@ Para evaluar el cumplimiento de los objetivos definidos en las Historias de Usua
 
 - **Criterios evaluados:** Hashing seguro, transmisión en canales seguros, separación de responsabilidades.
 - **Resultado:**  
-  Las contraseñas fueron correctamente encriptadas con **bcrypt**. La transmisión de datos se realizó bajo **HTTPS** con redirección automática desde HTTP. El módulo de autenticación fue validado de manera aislada del resto del sistema.
+  Las contraseñas fueron correctamente encriptadas con **bcrypt**. La transmisión de datos se realizó bajo HTTPS con redirección automática desde HTTP. El módulo de autenticación fue validado de manera aislada del resto del sistema.
 - **Impacto arquitectónico:**  
   Se confirmó la pertinencia de separar la autenticación en un módulo dedicado y utilizar algoritmos de hashing robustos, cumpliendo con el atributo de **Security**.
