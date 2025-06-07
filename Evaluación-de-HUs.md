@@ -22,7 +22,7 @@ Para evaluar el cumplimiento de los objetivos definidos en las Historias de Usua
 
 ---
 
-## HU: Encriptación de contraseñas
+## HU: Encriptación de contraseñas (HUB03)
 
 - **Criterios evaluados:** Hashing seguro, transmisión en canales seguros, separación de responsabilidades.
 - **Resultado:**  
