@@ -33,7 +33,7 @@ La decisión de integrar la API de OpenAI se basó en su capacidad para procesar
 
 ---
 
-## 4. Artefactos del sistema
+## 4. Artefactos del sistema (Diagrama de contexto y Modelo de dominio)
 
 - **Estado**: Sin cambios.
 - **Justificación**:  
