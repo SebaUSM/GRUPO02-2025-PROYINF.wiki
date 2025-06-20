@@ -1,5 +1,3 @@
-# 📏 Re-estimación de HUs y análisis de resultados
-
 ## 1. Introducción
 
 Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del proyecto, en base a la experiencia adquirida tras las implementaciones realizadas hasta el Hito 5. Se utiliza una escala de Story Points (SP) propia, mapeada a horas hombre (HH), que ha demostrado representar con mayor fidelidad el esfuerzo real observado.
