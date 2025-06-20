@@ -15,7 +15,7 @@
 * [Evaluación de HUs](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-HUs)
 * [Registro del trabajo - Hito 4](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo-%E2%80%90-Hito-4)
 * [Actualización de artefactos y código](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Actualizaci%C3%B3n-de-artefactos-y-c%C3%B3digo)
-* [Inspección de código con SonarQube: resultados y correcciones]()
+* [Inspección de código con SonarQube: resultados y correcciones](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Inspecci%C3%B3n-de-c%C3%B3digo-con-SonarQube:-resultados-y-correcciones)
 * [Re-inspección del código y análisis de avances]()
 * [Pruebas de performance: diseño, ejecución y resultados]()
 * [Re-estimación de HUs y análisis de resultados]()
