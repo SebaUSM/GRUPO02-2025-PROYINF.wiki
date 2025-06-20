@@ -19,7 +19,7 @@
 * [Re-inspección del código y análisis de avances](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Re%E2%80%90inspecci%C3%B3n-del-c%C3%B3digo-y-an%C3%A1lisis-de-avances)
 * [Pruebas de performance: diseño, ejecución y resultados](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Pruebas-de-performance:-dise%C3%B1o,-ejecuci%C3%B3n-y-resultados)
 * [Re-estimación de HUs y análisis de resultados](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Re%E2%80%90estimaci%C3%B3n-de-HUs-y-an%C3%A1lisis-de-resultados)
-* [Registro del trabajo - Hito 5]()
+* [Registro del trabajo - Hito 5](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo-%E2%80%90-Hito-5)
 
 # Semestre pasado 2024-2
 Los elementos del trabajo son los siguientes:
