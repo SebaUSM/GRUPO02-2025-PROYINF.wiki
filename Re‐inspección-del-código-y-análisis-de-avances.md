@@ -1,4 +1,4 @@
-# 🔁 Reinspección del código
+# Reinspección del código
 
 ## 1. Introducción
 
@@ -28,7 +28,7 @@ Esta sección presenta la reinspección del código tras aplicar las correccione
   Los issues anteriores fueron corregidos exitosamente.  
   No se detectaron nuevos quality issues críticos.
 
-### 📊 Comparativa de resultados
+### Comparativa de resultados
 
 | Métrica                      | Antes | Después |
 |-----------------------------|-------|---------|
