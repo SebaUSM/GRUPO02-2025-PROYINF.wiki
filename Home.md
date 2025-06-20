@@ -14,6 +14,12 @@
 * [Trade-offs y Riesgos](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Trade%E2%80%90offs-y-Riesgos)
 * [Evaluación de HUs](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-HUs)
 * [Registro del trabajo - Hito 4](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/wiki/Registro-del-trabajo-%E2%80%90-Hito-4)
+* [Actualización de artefactos y código]()
+* [Inspección de código con SonarQube: resultados y correcciones]()
+* [Re-inspección del código y análisis de avances]()
+* [Pruebas de performance: diseño, ejecución y resultados]()
+* [Re-estimación de HUs y análisis de resultados]()
+* [Registro del trabajo - Hito 5]()
 
 # Semestre pasado 2024-2
 Los elementos del trabajo son los siguientes:
