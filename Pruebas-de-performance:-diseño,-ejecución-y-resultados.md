@@ -16,7 +16,7 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
 
 ## 3. Ejecución de pruebas
 
-### 📌 Prueba 1 – GET `/boletines`
+### Prueba 1 – GET `/boletines`
 
 - **Configuración**:  
   - 30 usuarios virtuales  
@@ -33,7 +33,7 @@ Gráfico:
 
 ---
 
-### 📌 Prueba 2 – POST `/buscar`
+### Prueba 2 – POST `/buscar`
 
 - **Configuración**:  
   - 10 usuarios  
@@ -50,7 +50,7 @@ Gráfico:
 
 ---
 
-### 📌 Prueba 3 – Carga combinada (GET y POST)
+### Prueba 3 – Carga combinada (GET y POST)
 
 - **Configuración**:  
   - 40 usuarios  
