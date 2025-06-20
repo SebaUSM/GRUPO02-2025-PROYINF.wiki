@@ -1,4 +1,4 @@
-Se realizó lo siguiente:
+Se concretó lo siguiente:
 
 | Nombre de grupo | Fecha de registro | HU | Nombre tarea | Ámbito de tarea | Descripción de trabajo | Tiempo estimado (HH) |
 |-----------------|-------------------|----|--------------|------------------|-------------------------|-----------------------|
