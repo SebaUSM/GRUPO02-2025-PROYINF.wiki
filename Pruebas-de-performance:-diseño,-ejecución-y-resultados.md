@@ -1,5 +1,3 @@
-# 📊 Pruebas de performance: diseño, ejecución y resultados
-
 ## 1. Introducción
 
 El objetivo de estas pruebas es evaluar la **capacidad del sistema para responder bajo carga** en tres escenarios típicos: consulta de boletines, generación de resultados vía OpenAI, y solicitudes simultáneas mixtas. Las pruebas se diseñaron usando **Apache JMeter**.
