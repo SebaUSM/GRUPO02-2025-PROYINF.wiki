@@ -1,1 +1,58 @@
-HU's
+# 📏 Re-estimación de HUs y análisis de resultados
+
+## 1. Introducción
+
+Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del proyecto, en base a la experiencia adquirida tras las implementaciones realizadas hasta el Hito 5. Se utiliza una escala de Story Points (SP) propia, mapeada a horas hombre (HH), que ha demostrado representar con mayor fidelidad el esfuerzo real observado.
+
+---
+
+## 2. Escala actual de estimación
+
+| Story Point (SP) | Horas Hombre (HH) |
+|------------------|-------------------|
+| 1                | 2                 |
+| 2                | 5                 |
+| 3                | 8                 |
+| 4                | 11                |
+| 5                | 14                |
+| 6                | 17                |
+| 7                | 20                |
+| 8                | 23                |
+| 9                | 27                |
+| 10               | 32                |
+
+> Esta escala fue utilizada para realizar las nuevas estimaciones y evaluar el grado de desviación respecto a la planificación original.
+
+---
+
+## 3. Comparación entre estimación y esfuerzo real
+
+| HU     | Descripción breve                         | Estimación original (SP) | Estimación original (HH) | Esfuerzo real (HH) | Reestimación (SP) | Observación                      |
+|--------|--------------------------------------------|---------------------------|---------------------------|---------------------|--------------------|----------------------------------|
+| HU-01  | Subida de boletines PDF                    | 3                         | 8                         | 10                  | 4                  | Subestimada ligeramente          |
+| HU-04  | Visualización con búsqueda por OpenAI      | 5                         | 14                        | 17                  | 6                  | Subestimación por API externa    |
+| HU-06  | Pruebas de endpoints y validaciones        | 2                         | 5                         | 5                   | 2                  | Coincide                         |
+| HU-07  | Logs y manejo de errores                   | 3                         | 8                         | 11                  | 4                  | Ajuste por revisión e inspección |
+
+---
+
+## 4. Causas de desviación
+
+- Integraciones externas (como la API de OpenAI) introdujeron incertidumbre que no se consideró adecuadamente.
+- Algunas tareas tenían una complejidad técnica mayor que lo previsto inicialmente.
+- El esfuerzo adicional posterior a inspecciones de código no fue contemplado en la estimación inicial.
+- Algunas tareas fueron mal definidas: demasiado amplias o sin suficiente desglose.
+
+---
+
+## 5. Lecciones aprendidas
+
+- Para tareas que involucren APIs externas o procesamiento de datos (como OpenAI), se recomienda asignar SP ≥ 5.
+- Las tareas de 8+ HH deberían subdividirse en sub-HUs o tareas técnicas.
+- El equipo incorporará buffers explícitos y validaciones colectivas al momento de estimar.
+
+---
+
+## 6. Conclusión
+
+La re-estimación reflejó una tendencia a subestimar el esfuerzo real en funcionalidades complejas o no exploradas. Esta corrección permite afinar la planificación de futuros sprints, ajustar la carga del equipo y mejorar la previsibilidad del proyecto.
