@@ -14,29 +14,13 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
 
 ---
 
-## 3. Ejecución de pruebas
+## 3. Ejecución de prueba
 
-### Prueba 1 – GET `/boletines`
-
-- **Configuración**:  
-  - 30 usuarios virtuales  
-  - Duración: 1 minuto  
-  - Ramp-up: 15 segundos  
-- **Resultados**:  
-  - Tiempo medio: **820 ms**  
-  - Tasa de error: **0%**  
-  - Throughput: **~150 requests/minuto**  
-- **Conclusión**: Cumple los criterios de respuesta definidos.
-
-Gráfico:
-![Prueba 1](../loadtests/prueba1_resultado.png)
-
----
 
 ### Prueba 2 – POST `/buscar`
 
 - **Configuración**:  
-  - 10 usuarios  
+  - 50 usuarios  
   - Cada uno hace una búsqueda con palabras clave distintas  
   - Se mide el tiempo de respuesta desde la petición hasta la recepción del resultado procesado por OpenAI  
 - **Resultados**:  
@@ -47,23 +31,6 @@ Gráfico:
 
 Gráfico:
 ![Prueba 2](../loadtests/prueba2_resultado.png)
-
----
-
-### Prueba 3 – Carga combinada (GET y POST)
-
-- **Configuración**:  
-  - 40 usuarios  
-  - 60% realizando GET `/boletines`, 40% realizando POST `/buscar`  
-  - Duración: 90 segundos  
-- **Resultados**:  
-  - Tiempo medio general: **1300 ms**  
-  - Tasa de error: **0.8%** (solo en 2 búsquedas con conexión lenta)  
-  - Throughput: 180 req/min  
-- **Conclusión**: Sistema estable bajo carga combinada. El rendimiento decrece moderadamente pero se mantiene aceptable.
-
-Gráfico:
-![Prueba 3](../loadtests/prueba3_resultado.png)
 
 ---
 
