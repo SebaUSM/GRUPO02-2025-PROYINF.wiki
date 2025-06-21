@@ -6,8 +6,8 @@ En esta sección se documenta la inspección de calidad de código realizada con
 ## 2. Configuración de la inspección
 
 - **Herramienta utilizada**: SonarQube
-- **Sección inspeccionada**: ``
-- **Fecha de ejecución**: `DD/MM/2025`
+- **Sección inspeccionada**: `Security`
+- **Fecha de ejecución**: `21/06/2025`
 - **Versión del proyecto analizada**: `1.0`
 
 ---
@@ -15,9 +15,9 @@ En esta sección se documenta la inspección de calidad de código realizada con
 ## 3. Quality Issue #1
 
 ### Descripción del issue
-- **Tipo**: `Code Smell / Bug / Vulnerability`
-- **Descripción**: _Breve explicación del problema detectado._
-- **Severidad**: `Minor / Major / Critical / Blocker`
+- **Tipo**: `Security`
+- **Descripción**:  
+- **Severidad**: `Blocker`
 
 ### Captura
 ![Quality Issue 1](../inspections/issue1_screenshot.png)
@@ -32,9 +32,9 @@ En esta sección se documenta la inspección de calidad de código realizada con
 ## 4. Quality Issue #2
 
 ### Descripción del issue
-- **Tipo**: `Code Smell / Bug / Vulnerability`
+- **Tipo**: `Security`
 - **Descripción**: _Breve explicación del segundo problema detectado._
-- **Severidad**: `Minor / Major / Critical / Blocker`
+- **Severidad**: `Blocker`
 
 ### Captura
 ![Quality Issue 2](../inspections/issue2_screenshot.png)
