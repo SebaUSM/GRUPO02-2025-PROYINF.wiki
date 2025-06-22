@@ -23,13 +23,33 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
   - 10 usuarios  
   - Cada uno hace una búsqueda con palabras clave distintas  
   - Se mide el tiempo de respuesta desde la petición hasta la recepción del resultado procesado por OpenAI  
-- **Resultados**:  
-  - Tiempo medio: **5823 ms**  
-  - Tiempo máximo: **8392 ms**  
-  - Errores: **0%**  
+- **Resultados**:
+  - Para la primera palabra "arándanos":   
+    - Tiempo medio: **5823 ms**  
+    - Tiempo máximo: **8392 ms**  
+    - Errores: **0%**
+    -Ejecución:![Palabra 1](../loadtests/prueba1_resultado.png)
+
+  - Para la segunda palabra "clima":
+    - Tiempo medio: **6268 ms**  
+    - Tiempo máximo: **7539 ms**  
+    - Errores: **0%**
+    - Ejecución: ![Palabra 2](../loadtests/prueba2_resultado.png)
+
+  - Para la tercera palabra "archipiélago:"
+    - Tiempo medio: **7781 ms**  
+    - Tiempo máximo: **17461 ms**  
+    - Errores: **0%**
+    - Ejecución: ![Palabra 3](../loadtests/prueba3_resultado.png)
+
+  - Para la cuarta palabra "":   
+    - Tiempo medio: **10215 ms**  
+    - Tiempo máximo: **25303 ms**  
+    - Errores: **0%**
+    -Ejecución:![Palabra 4](../loadtests/prueba4_resultado.png)
 
 Gráfico:
-![Prueba 2](../loadtests/prueba2_resultado.png)
+![Prueba 2](../loadtests/pruebagrafico_resultado.png)
 
 ---
 
@@ -46,4 +66,4 @@ Gráfico:
 
 ## 5. Conclusión
 
-Las pruebas, si bien no tenían falla, nos mostraron valores de tiempo que salen del rango de lo que esperamos y creemos que sería satisfactorio para el usuario.
+Las pruebas, si bien no tenían falla, nos mostraron valores de tiempo que salen del rango de lo que esperamos y creemos que sería satisfactorio para el usuario, esto puede deberse a que al .
