@@ -1,6 +1,6 @@
 ## 1. Introducción
 
-El objetivo de estas pruebas es evaluar la **capacidad del sistema para responder bajo carga** en tres escenarios típicos: consulta de boletines, generación de resultados vía OpenAI, y solicitudes simultáneas mixtas. Las pruebas se diseñaron usando **Apache JMeter**.
+El objetivo de estas pruebas es evaluar la **capacidad del sistema para responder bajo carga** en tres escenarios típicos: consulta de boletines, generación de resultados vía OpenAI, y solicitudes simultáneas mixtas. Se ejecutará tan solo una prueba, la cual será la de generación de resultados vía OpenAI, usando **Apache JMeter**.
 
 ---
 
@@ -20,14 +20,13 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
 ### Prueba 2 – POST `/buscar`
 
 - **Configuración**:  
-  - 50 usuarios  
+  - 10 usuarios  
   - Cada uno hace una búsqueda con palabras clave distintas  
   - Se mide el tiempo de respuesta desde la petición hasta la recepción del resultado procesado por OpenAI  
 - **Resultados**:  
-  - Tiempo medio: **2725 ms**  
-  - Tiempo máximo: **3100 ms**  
+  - Tiempo medio: **5823 ms**  
+  - Tiempo máximo: **8392 ms**  
   - Errores: **0%**  
-- **Conclusión**: Dentro de lo esperado considerando el tiempo de respuesta de la API externa.
 
 Gráfico:
 ![Prueba 2](../loadtests/prueba2_resultado.png)
@@ -47,4 +46,4 @@ Gráfico:
 
 ## 5. Conclusión
 
-Las pruebas demuestran que el sistema responde de forma estable y eficaz en sus funciones clave: consulta de boletines y búsqueda semántica. La integración con OpenAI no degrada significativamente la experiencia de usuario bajo carga moderada.
+Las pruebas, si bien no tenían falla, nos mostraron valores de tiempo que salen del rango de lo que esperamos y creemos que sería satisfactorio para el usuario.
