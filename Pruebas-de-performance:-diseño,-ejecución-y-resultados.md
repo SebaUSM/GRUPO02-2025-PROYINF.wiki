@@ -28,28 +28,32 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
     - Tiempo medio: **5823 ms**  
     - Tiempo máximo: **8392 ms**  
     - Errores: **0%**
-    -Ejecución:![Palabra 1](../loadtests/prueba1_resultado.png)
+    -Ejecución:![Palabra 1](../loadtest/prueba1_resultado.png)
+    - Gráfico: ![Gráfico ](../loadtest/imagen2.png)
 
   - Para la segunda palabra "clima":
     - Tiempo medio: **6268 ms**  
     - Tiempo máximo: **7539 ms**  
     - Errores: **0%**
-    - Ejecución: ![Palabra 2](../loadtests/prueba2_resultado.png)
+    - Ejecución: ![Palabra 2](../loadtest/prueba2_resultado.png)
+    - Gráfico: ![Gráfico 2](../loadtest/imagen3.png)
 
   - Para la tercera palabra "archipiélago:"
     - Tiempo medio: **7781 ms**  
     - Tiempo máximo: **17461 ms**  
     - Errores: **0%**
-    - Ejecución: ![Palabra 3](../loadtests/prueba3_resultado.png)
+    - Ejecución: ![Palabra 3](../loadtest/prueba3_resultado.png)
+    - Gráfico: ![Gráfico 3](../loadtest/imagen4.png)
 
   - Para la cuarta palabra "":   
     - Tiempo medio: **10215 ms**  
     - Tiempo máximo: **25303 ms**  
     - Errores: **0%**
-    -Ejecución:![Palabra 4](../loadtests/prueba4_resultado.png)
+    -Ejecución:![Palabra 4](../loadtest/prueba4_resultado.png)
+    - Gráfico: ![Gráfico 4](../loadtest/imagen4.png)
 
 Gráfico:
-![Prueba 2](../loadtests/pruebagrafico_resultado.png)
+![Prueba 2](../loadtest/imagen1.png)
 
 ---
 
