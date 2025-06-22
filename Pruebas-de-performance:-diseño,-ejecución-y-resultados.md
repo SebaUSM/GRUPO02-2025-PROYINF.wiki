@@ -28,32 +28,45 @@ El objetivo de estas pruebas es evaluar la **capacidad del sistema para responde
     - Tiempo medio: **5823 ms**  
     - Tiempo máximo: **8392 ms**  
     - Errores: **0%**
-    -Ejecución:![Palabra 1](../loadtest/prueba1_resultado.png)
-    - Gráfico: ![Gráfico ](../loadtest/imagen2.png)
+    -Ejecución:![Palabra 1](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/loadtest/prueba1_resultado.png)
+    - Gráfico:
+
+      <img src="https://github.com/SebaUSM/GRUPO02-2025-PROYINF/raw/main/loadtest/Imagen2.png" width="300" height="200">
+
 
   - Para la segunda palabra "clima":
     - Tiempo medio: **6268 ms**  
     - Tiempo máximo: **7539 ms**  
     - Errores: **0%**
-    - Ejecución: ![Palabra 2](../loadtest/prueba2_resultado.png)
-    - Gráfico: ![Gráfico 2](../loadtest/imagen3.png)
+    - Ejecución: ![Palabra 2](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/loadtest/prueba2_resultado.png)
+    - Gráfico: 
+
+     <img src="https://github.com/SebaUSM/GRUPO02-2025-PROYINF/raw/main/loadtest/Imagen3.png" width="300" height="200">
+
 
   - Para la tercera palabra "archipiélago:"
     - Tiempo medio: **7781 ms**  
     - Tiempo máximo: **17461 ms**  
     - Errores: **0%**
-    - Ejecución: ![Palabra 3](../loadtest/prueba3_resultado.png)
-    - Gráfico: ![Gráfico 3](../loadtest/imagen4.png)
+    - Ejecución: ![Palabra 3](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/loadtest/prueba3_resultado.png)
+    - Gráfico: 
+      
+      <img src="https://github.com/SebaUSM/GRUPO02-2025-PROYINF/raw/main/loadtest/Imagen4.png" width="300" height="200">
+
 
   - Para la cuarta palabra "":   
     - Tiempo medio: **10215 ms**  
     - Tiempo máximo: **25303 ms**  
     - Errores: **0%**
-    -Ejecución:![Palabra 4](../loadtest/prueba4_resultado.png)
-    - Gráfico: ![Gráfico 4](../loadtest/imagen4.png)
+    -Ejecución:![Palabra 4](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/loadtest/prueba4_resultado.png)
+    - Gráfico: 
 
-Gráfico:
-![Prueba 2](../loadtest/imagen1.png)
+     <img src="https://github.com/SebaUSM/GRUPO02-2025-PROYINF/raw/main/loadtest/Imagen5.png" width="300" height="200">
+
+
+**Gráfico resumen resultados**:
+
+<img src="https://github.com/SebaUSM/GRUPO02-2025-PROYINF/raw/main/loadtest/Imagen1.png" width="450" height="300">
 
 ---
 
@@ -70,4 +83,4 @@ Gráfico:
 
 ## 5. Conclusión
 
-Las pruebas, si bien no tenían falla, nos mostraron valores de tiempo que salen del rango de lo que esperamos y creemos que sería satisfactorio para el usuario, esto puede deberse a que al .
+Las pruebas, si bien no generaron fallas ni errores directos, arrojaron tiempos de respuesta que superan lo que esperábamos y que consideramos aceptable desde la perspectiva del usuario final. Esto puede deberse a que al aumentar la carga simultánea sobre el sistema, se produce una saturación de recursos, lo que incrementa la latencia, o también puede deberse a la calidad de la api, ya que, si bien esta es de pago de OpenAI, puede que pagando por una mejor los datos sean procesados más rápido o mejores mucho más su funcionamiento.
