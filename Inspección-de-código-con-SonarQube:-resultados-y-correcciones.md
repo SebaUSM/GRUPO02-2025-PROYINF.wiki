@@ -16,16 +16,17 @@ En esta sección se documenta la inspección de calidad de código realizada con
 
 ### Descripción del issue
 - **Tipo**: `Security`
-- **Descripción**:  
+- **Descripción**: Uso de una contraseña codificada directamente en el archivo fuente (hard-coded password), lo que representa una vulnerabilidad crítica de seguridad, especialmente si el repositorio es compartido o público.
 - **Severidad**: `Blocker`
 
 ### Captura
 ![Quality Issue 1](../inspections/issue1_screenshot.png)
 
 ### Corrección aplicada
-- **Archivo modificado**: `ruta/archivo.go`
-- **Línea/s afectada/s**: `número de línea`
-- **Cambio realizado**: _Explicación concreta del cambio aplicado en el código._
+- **Archivo modificado**: `knexfile.js`
+- **Línea/s afectada/s**: `Línea 29 (donde aparece: password: 'password' )`
+- **Cambio realizado**: Se eliminó la contraseña escrita directamente en el código y se reemplazó por el uso de una variable de entorno: 
+password: process.env.DB_PASSWORD
 
 ---
 
