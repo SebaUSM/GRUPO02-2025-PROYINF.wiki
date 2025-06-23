@@ -16,7 +16,7 @@ En esta sección se documenta la inspección de calidad de código realizada con
 
 ### Descripción del issue
 - **Tipo**: `Security`
-- **Descripción**: Uso de una contraseña codificada directamente en el archivo fuente (hard-coded password), lo que representa una vulnerabilidad crítica de seguridad, especialmente si el repositorio es compartido o público.
+- **Descripción**: Uso de una contraseña codificada directamente en el archivo fuente, lo que representa una vulnerabilidad crítica de seguridad, especialmente si el repositorio es compartido o público.
 - **Severidad**: `Blocker`
 
 ### Captura
@@ -24,7 +24,7 @@ En esta sección se documenta la inspección de calidad de código realizada con
 
 ### Corrección aplicada
 - **Archivo modificado**: `knexfile.js`
-- **Línea/s afectada/s**: Línea 29 (donde aparece: password: 'password' )
+- **Línea/s afectada/s**: `Línea 29`
 - **Cambio realizado**: Se eliminó la contraseña escrita directamente en el código y se reemplazó por el uso de una variable de entorno: 
 password: process.env.DB_PASSWORD
 
