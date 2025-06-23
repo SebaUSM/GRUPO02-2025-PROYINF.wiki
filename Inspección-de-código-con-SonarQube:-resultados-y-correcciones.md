@@ -24,7 +24,7 @@ En esta sección se documenta la inspección de calidad de código realizada con
 
 ### Corrección aplicada
 - **Archivo modificado**: `knexfile.js`
-- **Línea/s afectada/s**: `Línea 29 (donde aparece: password: 'password' )`
+- **Línea/s afectada/s**: Línea 29 (donde aparece: password: 'password' )
 - **Cambio realizado**: Se eliminó la contraseña escrita directamente en el código y se reemplazó por el uso de una variable de entorno: 
 password: process.env.DB_PASSWORD
 
@@ -33,17 +33,18 @@ password: process.env.DB_PASSWORD
 ## 4. Quality Issue #2
 
 ### Descripción del issue
-- **Tipo**: `Security`
-- **Descripción**: _Breve explicación del segundo problema detectado._
+- **Tipo**: `SQL Injection`
+- **Descripción**: Uso de una consulta SQL construida dinámicamente con interpolación de variables (${tabla}), lo cual puede ser riesgoso si no se validan adecuadamente las entradas. Esta práctica incrementa el riesgo de inyecciones SQL si se usan valores no confiables.
 - **Severidad**: `Blocker`
 
 ### Captura
 ![Quality Issue 2](../inspections/issue2_screenshot.png)
 
 ### Corrección aplicada
-- **Archivo modificado**: `ruta/archivo.go`
-- **Línea/s afectada/s**: `número de línea`
-- **Cambio realizado**: _Explicación concreta del cambio aplicado en el código._
+- **Archivo modificado**: `public/js/backup.js`
+- **Línea/s afectada/s**: `Línea 33`
+- **Cambio realizado**: Se reemplazó la consulta construida con interpolación por una consulta parametrizada utilizando variables seguras. Ejemplo (en PostgreSQL):
+pgcon.query('SELECT name FROM users WHERE id = $1', [userinput], (err, res) => {});
 
 ---
 
