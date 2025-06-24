@@ -37,7 +37,7 @@ Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del 
 
 ---
 
-4. Causas de desviación
+## 4. Causas de desviación
 
 - Integraciones externas (como la API de OpenAI) introdujeron incertidumbre que no se consideró adecuadamente.
 - Algunas tareas tenían una complejidad técnica mayor que lo previsto inicialmente, como la lógica de encriptación o la personalización visual sin código.
@@ -48,7 +48,7 @@ Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del 
 
 ---
 
-5. Lecciones aprendidas
+## 5. Lecciones aprendidas
 
 - Para tareas que involucren APIs externas o procesamiento de datos (como OpenAI), se recomienda asignar SP ≥ 5.
 - Las tareas de 8+ HH deberían subdividirse en sub-HUs o tareas técnicas.
@@ -58,7 +58,7 @@ Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del 
 
 ---
 
-6. Conclusión
+## 6. Conclusión
 
 La re-estimación reflejó una tendencia a subestimar el esfuerzo real en funcionalidades complejas o no exploradas. Las desviaciones más significativas se observaron en tareas con integraciones externas, personalización visual, validaciones de seguridad y automatización.
 Esta corrección permite afinar la planificación de futuros sprints, ajustar la carga del equipo y mejorar la previsibilidad del proyecto. Además, aporta insumos valiosos para mejorar el desglose de historias y la calidad de las estimaciones iniciales.
