@@ -50,9 +50,9 @@ Ejemplo: pgcon.query('SELECT name FROM users WHERE id = $1', [userinput], (err, 
 
 ## 5. Resultados posteriores a la corrección
 
-- **Nueva inspección ejecutada**: `Sí / No`
-- **Issues pendientes**: `Cantidad y tipo (si los hay)`
-- **Mejoras observadas**: _Describe mejoras como disminución de deuda técnica o mejor cobertura._
+- **Nueva inspección ejecutada**: `Sí`
+- **Issues pendientes**: `Errores menores`
+- **Mejoras observadas**: Se solucionaron problemas de seguridad que afectan a la encriptación de contraseñas 
 
 ---
 
@@ -65,7 +65,7 @@ Ejemplo: pgcon.query('SELECT name FROM users WHERE id = $1', [userinput], (err, 
 
 ## 7. Reflexión
 
-> _¿Qué aprendizajes surgieron de esta inspección? ¿Qué buenas prácticas se podrían incorporar al flujo de desarrollo para prevenir estos problemas a futuro?_
+Se observa que a medida que el sistema se va complejizando, los errores se vuelven más comunes, por lo que es importante estar constantemente actualizando el código para cumplir con los nuevos parámetros de seguridad. 
 
 ---
 
