@@ -44,12 +44,16 @@ Se cambió la estructura del código para que no hubieran problemas de seguridad
 
 ## 5. Análisis de resultados
 
-Se evidencia una mejora en el código, esto se puede visualizar tanto en la seguridad como el carga ejecutada con Jmeter. 
+Fue posible entregar integrar el aspecto de seguridad a las características de la pagina web, eliminando ciertos detalles que podían poner en riesgo la integridad de nuestro proyecto.
+
+Además, analizamos las implicancias que tiene utilizar herramientas de inteligencia artificial (API) de una manera relativamente simple y cómo el rendimiento se ve afectado al realizar varias peticiones o solicitudes a dicha api.
 
 ## 6. Evidencia versionada
 
-El código general fue actualizado, se encuentran las mejoras tanto de la integración de Open AI, como de seguridad.
+Se actualizaron aspectos de seguridad y funcionales de la pagina web, se comenzó a implementar la funcionalidad de búsqueda y filtrado de información, utilizando herramientas de inteligencia artificial, en específico la API de OPENAI. Además se encuentra en proceso la creación de la interfaz interactiva para edición del formato de boletines.
 
 ## 7. Conclusión
 
-El sistema presenta mayor seguridad y mayor utilidad para los usuarios. 
+El sistema presenta mayor seguridad y, de a poco, se va haciendo más robusto. En esta ocasión nos enfocamos en aspectos que creemos eran los más relevantes; seguridad y eficiencia. Solucionando problemas de vulnerabilidad y atacando uno de los focos principales de la plataforma, el ahorro de tiempo en la búsqueda de información.
+
+Si bien nos encontramos bastante lejos de un producto final, creemos que vamos por un buen camino, enfocándonos en aspectos que son realmente importantes o agregarán valor al negocio. 
