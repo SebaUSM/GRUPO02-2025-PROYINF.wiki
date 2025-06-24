@@ -11,7 +11,7 @@ No se han realizado modificaciones estructurales en los artefactos del sistema, 
 ### Cambio 1: Incorporación de búsqueda semántica en PDF
 
 - **Archivo modificado**: `api.js`
-- **Líneas afectadas**: Se agregó una nueva función `buscarContenidoRelevante()` y se integró al endpoint correspondiente.
+- **Líneas afectadas**: Se agregó una nueva función y se integró al endpoint correspondiente.
 - **Motivación del cambio**:  
   Mejorar la usabilidad del sistema al permitir identificar contenido importante dentro del boletín sin leerlo completamente. Esta necesidad surgió durante pruebas internas y análisis de necesidades de usuarios.
 - **Detalle del cambio**:  
@@ -43,11 +43,7 @@ La decisión de integrar la API de OpenAI se basó en su capacidad para procesar
 
 ## 5. Evidencia de versionamiento
 
-Todos los cambios fueron registrados en el siguiente commit del repositorio:
-
-- Commit: `a1b2c3d` — "Integración de búsqueda semántica en PDF con OpenAI"
-
-_(Reemplazar con el enlace real al commit si corresponde)_
+Se actualizó el código trabajado según lo nuevos requisitos.
 
 ---
 
