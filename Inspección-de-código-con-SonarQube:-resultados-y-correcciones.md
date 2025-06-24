@@ -20,7 +20,7 @@ En esta sección se documenta la inspección de calidad de código realizada con
 - **Severidad**: `Blocker`
 
 ### Captura
-![Quality Issue 1](/inspections/version_1.0/Q1/image3.png)
+![Quality Issue 1](inspections/version_1.0/Q1/image3.png)
 
 ### Corrección aplicada
 - **Archivo modificado**: `knexfile.js`
