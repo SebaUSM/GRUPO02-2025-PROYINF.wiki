@@ -38,7 +38,7 @@ password: process.env.DB_PASSWORD
 - **Severidad**: `Blocker`
 
 ### Captura
-![Quality Issue 2](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/inspections/version_1.0/Q2/image3.png)
+![Quality Issue 2](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/inspections/version_1.0/Q2/image6.png)
 
 ### Corrección aplicada
 - **Archivo modificado**: `public/js/backup.js`
