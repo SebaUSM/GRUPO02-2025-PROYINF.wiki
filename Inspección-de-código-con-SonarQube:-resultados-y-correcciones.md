@@ -52,7 +52,7 @@ Ejemplo: pgcon.query('SELECT name FROM users WHERE id = $1', [userinput], (err, 
 
 - **Nueva inspección ejecutada**: `Sí`
 - **Issues pendientes**: `Errores menores`
-- **Mejoras observadas**: Se solucionaron problemas de seguridad que afectan a la encriptación de contraseñas 
+- **Mejoras observadas**: Se solucionaron problemas de seguridad que afectaban a la encriptación de contraseñas y consultas SQL.
 
 ---
 
