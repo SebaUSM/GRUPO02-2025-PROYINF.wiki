@@ -20,7 +20,7 @@ En esta sección se documenta la inspección de calidad de código realizada con
 - **Severidad**: `Blocker`
 
 ### Captura
-![Quality Issue 1](inspections/version_1.0/Q1/image3.png)
+![Quality Issue 1](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/inspections/version_1.0/Q1/image3.png)
 
 ### Corrección aplicada
 - **Archivo modificado**: `knexfile.js`
@@ -38,7 +38,7 @@ password: process.env.DB_PASSWORD
 - **Severidad**: `Blocker`
 
 ### Captura
-![Quality Issue 2](../inspections/issue2_screenshot.png)
+![Quality Issue 2](https://github.com/SebaUSM/GRUPO02-2025-PROYINF/blob/main/inspections/version_1.0/Q2/image3.png)
 
 ### Corrección aplicada
 - **Archivo modificado**: `public/js/backup.js`
