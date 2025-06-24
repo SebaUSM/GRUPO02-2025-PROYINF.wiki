@@ -25,12 +25,15 @@ Esta sección documenta la re-estimación de las Historias de Usuario (HUs) del 
 
 ## 3. Comparación entre estimación y esfuerzo real
 
-| HU     | Descripción breve                         | Estimación original (SP) | Estimación original (HH) | Esfuerzo real (HH) | Reestimación (SP) | Observación                      |
-|--------|--------------------------------------------|---------------------------|---------------------------|---------------------|--------------------|----------------------------------|
-| HU-01  | Subida de boletines PDF                    | 3                         | 8                         | 10                  | 4                  | Subestimada ligeramente          |
-| HU-04  | Visualización con búsqueda por OpenAI      | 5                         | 14                        | 17                  | 6                  | Subestimación por API externa    |
-| HU-06  | Pruebas de endpoints y validaciones        | 2                         | 5                         | 5                   | 2                  | Coincide                         |
-| HU-07  | Logs y manejo de errores                   | 3                         | 8                         | 11                  | 4                  | Ajuste por revisión e inspección |
+| HU     | Descripción breve                         | Estimación original (SP) | Estimación original (HH) | Esfuerzo real (HH) | Reestimación (SP) | Observación                                       |
+|--------|-------------------------------------------|---------------------------|---------------------------|--------------------|-------------------|---------------------------------------------------|
+| HU-01  | Personalización de boletines              | 3                         | 8                         | 11                 | 4                 | Subestimada ligeramente                           |
+| HU-02  | Notificaciones de actualizaciones         | 3                         | 8                         | 10                 | 4                 | Ajuste por lógica de notificación y UI            |
+| HU-03  | Sistema de encriptación de contraseñas    | 4                         | 11                        | 14                 | 5                 | Complejidad técnica no prevista                   |
+| HU-04  | Descarga de boletín                       | 3                         | 8                         | 10                 | 4                 | Ajuste por integración y errores                  |
+| HU-05  | Visualización de boletín                  | 3                         | 8                         | 9                  | 4                 | Subestimación por validaciones visuales           |
+| HU-06  | Respaldo de datos y boletines             | 3                         | 8                         | 10                 | 4                 | Esfuerzo adicional por automatización y alertas   |
+
 
 ---
 
