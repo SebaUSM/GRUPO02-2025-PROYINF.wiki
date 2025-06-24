@@ -53,7 +53,9 @@ Ejemplo: pgcon.query('SELECT name FROM users WHERE id = $1', [userinput], (err, 
 - **Nueva inspección ejecutada**: `Sí`
 - **Issues pendientes**: `Errores menores` los cuales fueron revisados como falsos positivos o no de gran relevancia.
 - **Mejoras observadas**: Se solucionaron problemas de seguridad que afectaban a la encriptación de contraseñas y posibles injections SQL.
-- **Capturas de la corrección**: https://cdn.discordapp.com/attachments/1350856773233410258/1387120210317938688/image.png?ex=685c2fdd&is=685ade5d&hm=d38ad354743768e644652f95dd7a2acf47cb89d0a3407997dea569a59c95d383&
+- **Capturas de la corrección**: 
+![image](https://github.com/user-attachments/assets/4135137c-dcdf-43a5-93b1-739d0b19cdf2)
+
 
 ---
 
